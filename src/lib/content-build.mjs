@@ -136,7 +136,10 @@ function errorList(file, data, sections, rel) {
 	// Machine translations (translated_from) inherit the contract from their source.
 	if (data.translated_from && !/^[a-z]{2}\/[a-z0-9-]+$/.test(data.translated_from)) errors.push('translated_from must be <lang>/<slug>');
 	if (!data.canonical && !data.original_url && !data.noindex && !data.translated_from) {
-		if (!Array.isArray(data.tldr) || data.tldr.length < 2 || data.tldr.length > 4) errors.push('tldr needs 2-4 items');
+		const bNorm = new Set(Object.values(data.basically || {}).map((v) => String(v).replace(/^["'“”„]+|["'“”„]+$/g, '').replace(/\s+/g, ' ').trim().toLowerCase()));
+		const allQuotes = Array.isArray(data.tldr) && data.tldr.length > 0 && data.tldr.every((v) => bNorm.has(String(v).replace(/^["'“”„]+|["'“”„]+$/g, '').replace(/\s+/g, ' ').trim().toLowerCase()));
+		const maxTldr = allQuotes ? 10 : 4;
+		if (!Array.isArray(data.tldr) || data.tldr.length < 2 || data.tldr.length > maxTldr) errors.push(`tldr needs 2-${maxTldr} items`);
 		for (const section of sections.filter((s) => s.heading)) {
 			const line = data.basically?.[section.id];
 			if (!line) errors.push(`basically missing for section "${section.id}"`);

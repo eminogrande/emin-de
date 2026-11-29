@@ -180,6 +180,10 @@ main { display: block; }
 .art-hero__illustration { width: min(100%, 64rem); margin: clamp(2.5rem, 5vw, 4rem) auto 0; overflow: hidden; border-radius: 0.75rem; background: transparent; }
 .art-hero__illustration img { width: 100%; height: auto; margin: 0; }
 .art-hero__tldr { max-width: 42rem; margin: clamp(2rem, 4vw, 3rem) auto 0; color: var(--muted); text-align: left; }
+.art-hero__tldr-label { margin: 0 0 0.5rem; }
+.art-hero__tldr-list { margin: 0; padding-inline-start: 1.25rem; display: grid; gap: 0.45rem; }
+.art-hero__tldr-list a { color: var(--ink); text-decoration: underline; text-underline-offset: 0.2em; }
+.art-hero__tldr-list a:hover { color: var(--accent); }
 .art-meta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 0.6rem; margin-top: 1.5rem; color: var(--muted); }
 .art-meta p { margin: 0; }
 .art-meta a { color: var(--muted); }

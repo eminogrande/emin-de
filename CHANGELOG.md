@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-11-29: Why I Started Writing Articles With My Voice + clickable quote TL;DR + slop detector
+
+- Published `content/posts/en/2026/why-i-started-writing-with-my-voice.md` from Emin's 6-minute voice transcript (99.35% exact raw-word match in spoken prose, 10 verified public sources, measured stats table, untouched raw transcript appendix). Publication approved by Emin.
+- Generated house-style charcoal-and-oil cover (`content/media/why-i-started-writing-with-my-voice/cover.png`) plus nine transparent section illustrations (`content/media/why-i-started-writing-with-my-voice/sections/*.webp`), visually checked on cream (`#FDF6E3`) and dark (`#333333`) contact sheets.
+- Updated `src/components/Post.astro`, `src/styles/global.css`, `src/lib/content-build.mjs`, and `plugins/check_draft.py` so TL;DR entries matching section `basically` quotes render as clickable anchor links jumping straight to each section (allowing up to 10 quote items when all match `basically`), while preserving existing 2-4 item TL;DRs unchanged and excluding untouched `## Raw transcript` appendices from banned-word lint.
+- Added reusable `plugins/check_slop.py` detector supporting single-post word-lock + verbatim quote + AI fingerprint scoring (with optional Pangram/GPTZero API hooks) and `--audit-all` corpus auditing across native posts.
+
+```mermaid
+flowchart LR
+    A[Voice transcript] --> B[Word-lock + slop check]
+    B --> C[Clickable quote TL;DR + 9 section illustrations]
+    C --> D[emin.de deploy]
+```
+
 ## 2026-11-17: Sourced About page with talks and videos
 
 Expanded `/about` with a dated public biography of Emin Henri Mahrt, inline sources for proud, Dropspot, Abend, æternity, BSDEX and Nuri, four selected conference recordings, and further event and interview links. Removed unsupported or stale claims including DFJV recognition, "first and only", Mastercard, 100+ countries, a 100-person æternity team and authorship of Liechtenstein's Blockchain Act. HTML and `/about/index.md` now render from `src/content/about.mjs`; the shared YouTube handler loads `youtube-nocookie.com` only after a reader clicks. Research and exclusions: `docs/RESEARCH-emin-mahrt-about-20261117.md`.

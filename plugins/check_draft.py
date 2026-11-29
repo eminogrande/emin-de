@@ -37,17 +37,22 @@ def main(draft_path, transcript_path=None):
         for q in re.findall(r'"([^"]+)"', body):
             if ' '.join(q.split()) not in src:
                 fails.append(f'quote not verbatim in transcript: "{q[:60]}"')
-    if '\u2014' in body:
-        fails.append(f'em dash x{body.count(chr(0x2014))}')
-    low = body.lower()
+    prose_body = re.split(r'(?m)^## Raw transcript\b', body, maxsplit=1)[0]
+    if '\u2014' in prose_body:
+        fails.append(f'em dash x{prose_body.count(chr(0x2014))}')
+    low = prose_body.lower()
     fails += [f'banned word: {b}' for b in BANNED if re.search(r'\b' + re.escape(b) + r'\b', low)]
     tldr = re.search(r'(?ms)^tldr:\n((?:\s+- .*\n?)+)', fm)
-    n_tldr = len(re.findall(r'(?m)^\s+- ', tldr.group(1))) if tldr else 0
-    if not 2 <= n_tldr <= 4:
-        fails.append(f'tldr needs 2-4 items (found {n_tldr})')
+    tldr_items = [re.sub(r'^["\'\u201c\u201d\u201e]+|["\'\u201c\u201d\u201e]+$', '', m.strip()) for m in re.findall(r'(?m)^\s+- (.*)$', tldr.group(1))] if tldr else []
+    n_tldr = len(tldr_items)
     headings = re.findall(r'(?m)^## (.+)$', body)
     block = re.search(r'(?ms)^basically:\n((?:\s+[\w-]+: .*\n?)+)', fm)
     basically = dict(re.findall(r'(?m)^\s+([\w-]+): "?(.*?)"?\s*$', block.group(1))) if block else {}
+    b_norm = {' '.join(v.strip().strip('"\'“”„').lower().split()) for v in basically.values()}
+    all_quote_tldr = bool(tldr_items) and all(' '.join(x.lower().split()) in b_norm for x in tldr_items)
+    max_tldr = 10 if all_quote_tldr else 4
+    if not 2 <= n_tldr <= max_tldr:
+        fails.append(f'tldr needs 2-{max_tldr} items (found {n_tldr})')
     for h in headings:
         line = basically.get(slug(h))
         if not line:

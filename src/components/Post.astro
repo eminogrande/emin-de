@@ -30,6 +30,10 @@ const principlesPath = L === 'de' ? '/de/principles' : '/principles';
 // Closing quote: only the author's own words. The last Basically line of the
 // post, else nothing (the band then carries only the post footer).
 const closing = post.conclusion || [...bands].reverse().map(asideFor).find(Boolean) || null;
+const normQuote = (s) => String(s || '').replace(/^["'“”„]+|["'“”„]+$/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+const basicallyByQuote = new Map(Object.entries(post.basically || {}).map(([id, text]) => [normQuote(text), id]));
+const tldrItems = post.tldr.map((text) => ({ text, target: basicallyByQuote.get(normQuote(text)) || null }));
+const hasJumpTldr = tldrItems.some((item) => item.target);
 ---
 
 <article class="art" lang={post.lang}>
@@ -43,7 +47,17 @@ const closing = post.conclusion || [...bands].reverse().map(asideFor).find(Boole
 					<img src={post.cover.src} srcset={post.cover.srcset} sizes="(max-width: 64rem) calc(100vw - 2.5rem), 64rem" width={post.cover.width} height={post.cover.height} alt="" fetchpriority="high" decoding="async" />
 				</figure>
 			)}
-			{post.tldr.length > 0 && <p class="art-hero__tldr tldr"><strong>{ui.tldr}</strong> {post.tldr.join(' ')}</p>}
+			{post.tldr.length > 0 && hasJumpTldr && (
+				<div class="art-hero__tldr art-hero__tldr--quotes tldr">
+					<p class="art-hero__tldr-label"><strong>{ui.tldr}</strong></p>
+					<ul class="art-hero__tldr-list">
+						{tldrItems.map((item) => (
+							<li>{item.target ? <a href={`#${item.target}`}>{item.text}</a> : item.text}</li>
+						))}
+					</ul>
+				</div>
+			)}
+			{post.tldr.length > 0 && !hasJumpTldr && <p class="art-hero__tldr tldr"><strong>{ui.tldr}</strong> {post.tldr.join(' ')}</p>}
 			{post.tldr.length === 0 && post.tldrHtml && <p class="art-hero__tldr tldr"><strong>{ui.inShort}</strong> <Fragment set:html={post.tldrHtml} /></p>}
 
 			<div class="art-meta" aria-label={ui.info}>
