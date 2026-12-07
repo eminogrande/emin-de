@@ -8,8 +8,8 @@ translated_from: "en/proud-magazine-berlin-issue-1-summarized-and-interpreted-by
 source_sections: ["proud-magazine-unveiling-berlins-hidden-gems-and-shaping-urban-culture", "glamour-style-sexuality-and-wellness", "shaping-the-city"]
 category: culture
 format: summary
-author: emin
-provenance: mixed
+author: ai-desk
+provenance: ai_generated
 ai_assisted: true
 reviewed_by_human: false
 image: "/media/proud-magazine-berlin-issue-1-summarized-and-interpreted-by-claude-sonnet-and-wr/01-89b5e8de.png"

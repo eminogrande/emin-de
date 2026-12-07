@@ -15,7 +15,7 @@ reviewed_by_human: false
 tldr: ["Fine-Tuning nimmt ein vortrainiertes Modell und trainiert es mit deinen eigenen Finanzdaten weiter.", "Finanzdaten müssen zuerst bereinigt und normalisiert werden, dann wählst du ein Modell, das dazu passt.", "Training ist iterativ, und das Modell braucht Checks und regelmäßige Updates, wenn sich die Märkte ändern."]
 sections: [{"basically": "Nimm ein Modell, das schon viel weiß, und bring ihm deine spezifische Finanzaufgabe bei."}, {"basically": "Transaktionen, Nutzerverhalten, News und Social Posts. Bereinige und normalisiere sie, bevor du irgendwas anderes machst."}, {"basically": "Wähl ein Modell, das nah an deinen Daten dran ist, dann pass es in kleinen Schritten an und wiederhol das."}, {"basically": "Miss die Ergebnisse, fix, was danebenliegt, und lass das Modell weiterlernen, während sich die Märkte ändern."}, {"basically": "Finanzen laufen über Daten. Firmen, die ihre Modelle jetzt fine-tunen, bleiben vorne."}]
 ---
-Ich habe das mit Hilfe von [wordware.ai](http://wordware.ai) und mehreren Modellen geschrieben.
+Mit Hilfe von [wordware.ai](http://wordware.ai) und mehreren Modellen.
 
 In der Finanzwelt steht KI inzwischen im Mittelpunkt von vielen Innovationen und macht viele Finanzdienstleistungen schneller und günstiger. Aber wenn du das Beste rausholen willst, musst du ein vortrainiertes Modell auf deine eigenen Finanzaufgaben und deine eigenen Daten feintunen.
 

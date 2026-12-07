@@ -16,7 +16,7 @@ image: "/media/how-email-to-blog-publishing-works-on-emino-app/cover.webp"
 tldr: ["E-Mails an post@emino.app landen in Postfix, liegen in einem Maildir und werden von einem Importer gelesen.", "Der Importer prüft den Absender gegen eine Allowlist, wandelt die Mail in Markdown um und stößt den Build an.", "Ein Let's-Encrypt-Zertifikat deckt Nginx, Postfix und Dovecot ab, und certbot erneuert es."]
 sections: [{"basically": "DNS, ein TLS-Zertifikat, Postfix für den Empfang, Dovecot für IMAP, ein Importer und Nginx, das das statische Blog ausliefert."}, {"basically": "Absender von der Allowlist rein, Betreff wird Titel, Body wird Markdown, dann Build und Deploy."}, {"basically": "Acht Schritte von den DNS-Records bis zu Nginx, mit jedem Befehl, den du zum Nachbauen brauchst."}, {"basically": "Behalte die Zertifikatslaufzeit und die Logs im Auge und schick dir ab und zu selbst eine Testmail."}]
 ---
-Das ist der komplette technische Weg von einer E-Mail an post@emino.app bis zum veröffentlichten Post auf meinem Blog. Es geht um DNS und TLS, SMTP und IMAP, ums Filtern und Validieren und darum, was der Importer im Inneren macht. Das Flussdiagramm am Ende zeigt jetzt auch die Absender-Checks und das Parsen.
+Das ist der komplette technische Weg von einer E-Mail an post@emino.app bis zum veröffentlichten Post auf meinem Blog. Es geht um DNS und TLS, SMTP und IMAP, ums Filtern und Validieren und darum, was der Importer im Inneren macht.
 
 ## Die kurze Version
 

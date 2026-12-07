@@ -24,9 +24,9 @@ Kama umesoma makala haya na unaona ungependa kufanya kazi nami, Emin Mahrt, kwen
 
 Unapoichunguza Ethereum Virtual Machine (EVM) kwa upande wa usanifu wa lugha na usalama wa *runtime* ya kiwango cha chini, utaona vikwazo vingi katika usanifu wake. EVM ni mashine isiyo na aina (untyped), inayotegemea *stack* na mfumo wa kumbukumbu tambarare (flat memory), na inategemea sana utendaji wa *byte* za kiwango cha chini, mrukio ya kiholela (*arbitrary jumps*), na maneno ya 256-bit yasiyochujwa. Hiyo ilifanya kazi kuanzisha mfumo wa awali wa *smart contracts*, lakini maamuzi haya ya usanifu yalisababisha *bytecode* kubwa, utendaji wa polepole, na mashimo mengi ya usalama.
 
-Katika uchambuzi wa kina wa kiufundi, Dk. Erik Stenman anaelezea usanifu wa *Fast Aeternity Transaction Engine* (FATE), mashine ya mtandaoni ya kiwango cha juu na yenye mifumo thabiti (*strongly-typed*) iliyoundwa kurekebisha makosa ya zamani ya EVM. Kwa kufikiria upya jinsi VM ya blockchain inavyoshughulikia hali, kumbukumbu, na utekelezaji wa msimbo, Stenman na timu yake walipata mazingira ya utekelezaji ambapo msimbo ulioandaliwa (*compiled code*) ni mdogo mara 10 na unafanya kazi mara 3 haraka kuliko ule wa EVM.
+Katika mazungumzo ya kiufundi, Dk. Erik Stenman anaelezea usanifu wa *Fast Aeternity Transaction Engine* (FATE), mashine ya mtandaoni ya kiwango cha juu na yenye mifumo thabiti (*strongly-typed*) iliyoundwa kurekebisha makosa ya zamani ya EVM. Kwa kufikiria upya jinsi VM ya blockchain inavyoshughulikia hali, kumbukumbu, na utekelezaji wa msimbo, Stenman na timu yake walipata mazingira ya utekelezaji ambapo msimbo ulioandaliwa (*compiled code*) ni mdogo mara 10 na unafanya kazi mara 3 haraka kuliko ule wa EVM.
 
-Hivi ndivyo Stenman alivyofanya ili kuboresha dhana ya Ethereum EVM.
+Hivi ndivyo Stenman alivyofanya ili kuboresha EVM.
 
 ## Vigezo vya aina (typed variables) badala ya kumbukumbu tambarare
 

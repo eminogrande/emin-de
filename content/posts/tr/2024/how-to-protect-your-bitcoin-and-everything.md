@@ -92,7 +92,7 @@ Olay sadece güvenlik değil. Kriptoyu ve dijital hayatı herkes için çok daha
 
 ## Anlamı Olan Bir İsim
 
-NURI isminin benim için çok kişisel bir anlamı var, babamın adı. Bu karta onun adını vermek çok doğru hissettirdi çünkü tıpkı babam gibi bu kart da gücü, güvenilirliği ve sadakati temsil ediyor. Benim misyonum, Bitcoin veya başka bir kripto alan herkesin parasını hem güvende tutacak hem de kolayca erişebilecek araçlara sahip olmasını sağlamak.
+NURI isminin benim için çok kişisel bir anlamı var. Babamın adı. Bu karta onun adını vermek çok doğru hissettirdi çünkü tıpkı babam gibi bu kart da gücü, güvenilirliği ve sadakati temsil ediyor. Benim misyonum, Bitcoin veya başka bir kripto alan herkesin parasını hem güvende tutacak hem de kolayca erişebilecek araçlara sahip olmasını sağlamak.
 
 ---
 

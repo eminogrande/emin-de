@@ -24,9 +24,9 @@ Bu makaleyi okuyup benimle, Emin Mahrt ile, benzer harika şeyler üzerinde çal
 
 Ethereum Sanal Makinesi'ne (EVM) dil tasarımı ve düşük seviyeli çalışma zamanı güvenliği açısından baktığında, mimaride bir sürü darboğaz görürsün. EVM, tipli olmayan, yığın tabanlı bir makine. Düz bir bellek modeli var ve düşük seviyeli bayt manipülasyonuna, rastgele sıçramalara ve ham 256-bit kelimelere fazlasıyla bel bağlıyor. Bu, erken dönem akıllı kontrat ekosistemini başlatmak için işe yaradı, ama bu tasarım tercihleri şişkin bytecode'a, yavaş çalışmaya ve sık sık güvenlik açıklarına yol açtı.
 
-Teknik bir derinlemesine incelemede Dr. Erik Stenman, Fast Aeternity Transaction Engine'in (FATE) mimarisini anlatıyor. FATE, EVM'nin eski hatalarını düzeltmek için inşa edilmiş, üst seviye, güçlü tipli bir sanal makine. Bir blockchain VM'sinin durumu, belleği ve kod çalıştırmayı nasıl ele aldığını baştan düşünerek, Stenman ve ekibi öyle bir çalıştırma ortamı elde ettiler ki derlenen kod, EVM eşdeğerine göre neredeyse 10 kat daha küçük ve 3 kat daha hızlı çalışıyor.
+Teknik bir konuşmada Dr. Erik Stenman, Fast Aeternity Transaction Engine'in (FATE) mimarisini anlatıyor. FATE, EVM'nin eski hatalarını düzeltmek için inşa edilmiş, üst seviye, güçlü tipli bir sanal makine. Bir blockchain VM'sinin durumu, belleği ve kod çalıştırmayı nasıl ele aldığını baştan düşünerek, Stenman ve ekibi öyle bir çalıştırma ortamı elde ettiler ki derlenen kod, EVM eşdeğerine göre neredeyse 10 kat daha küçük ve 3 kat daha hızlı çalışıyor.
 
-Stenman, Ethereum EVM paradigmasını daha iyi hale getirmek için bunları yaptı.
+Stenman, EVM'yi daha iyi hale getirmek için bunları yaptı.
 
 ## Düz bellek yerine tipli değişkenler
 
