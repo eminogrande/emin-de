@@ -264,6 +264,8 @@ tbody tr:last-child > * { border-bottom: 0; }
 .page .tldr, .page .basically { color: var(--muted); }
 .note, .ai-label { color: var(--muted); }
 .provenance, .first-published { color: var(--muted); }
+.disclosure { color: var(--muted); margin: 1.5rem 0; }
+.disclosure a { color: var(--ink); }
 .about-top { display: grid; grid-template-columns: minmax(0, 1fr) 13rem; gap: 2rem 3rem; align-items: start; }
 .portrait { margin: 0; width: 100%; }
 .portrait img, .portrait .monogram { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 0.5rem; }

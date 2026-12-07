@@ -1,5 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import Disclosure from '../components/Disclosure.astro';
+import { PAGE_SOURCES } from '../lib/disclosure.mjs';
 import Portrait from '../components/Portrait.astro';
 import LiteYouTubeScript from '../components/LiteYouTubeScript.astro';
 import { AUTHOR_NAME, SITE } from '../lib/site.mjs';
@@ -28,5 +30,6 @@ const html = renderHtml(aboutMarkdown());
 		<Fragment set:html={html} />
 	</div>
 
+	<Disclosure lang="en" file={PAGE_SOURCES['/about']} />
 	<LiteYouTubeScript />
 </Base>

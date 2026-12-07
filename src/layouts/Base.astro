@@ -151,7 +151,7 @@ const languageMenu = activeLangs.map((l) => ({ code: l, label: localeOf(l).label
 			<div class="wrap">
 				<div>
 					<p class="principle"><a href={de ? '/de/principles' : '/principles'}>{principleLine}</a></p>
-					<p>{T('Written by')} {AUTHOR_NAME}, {T('publisher of')} <a href={config.publisher.publication.url}>{config.publisher.publication.name}</a>. {T('Every post is a Markdown file on')} <a href={config.repo}>GitHub</a>.</p>
+					<p>{AUTHOR_NAME}, {T('publisher of')} <a href={config.publisher.publication.url}>{config.publisher.publication.name}</a>. {T('Every post is a Markdown file on')} <a href={config.repo}>GitHub</a>.</p>
 				</div>
 				<div>
 					<p class="foot-title">{T('Read')}</p>

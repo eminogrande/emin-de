@@ -1,0 +1,13 @@
+---
+// One restrained note per page: who wrote the text, whether AI helped, that AI
+// can make mistakes, and a direct path to propose an edit on GitHub. Wording
+// comes from src/lib/disclosure.mjs, which never prints a front-matter enum or
+// an internal review flag.
+import { editUrl, MISTAKE } from '../lib/disclosure.mjs';
+import { tr } from '../lib/paths.mjs';
+const { lang, file, sentences = [] } = Astro.props;
+---
+<p class="disclosure" lang={lang}>
+	{[...sentences, tr(lang, MISTAKE)].join(' ')}{' '}
+	<a href={editUrl(file)} rel="noopener">{tr(lang, 'Found an error? Edit this page on GitHub')}</a>.
+</p>

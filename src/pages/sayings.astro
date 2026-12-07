@@ -1,5 +1,7 @@
 ---
 // Public list of every proverb, poem line and quote on the site (src/lib/sayings.mjs).
+import Disclosure from '../components/Disclosure.astro';
+import { PAGE_SOURCES } from '../lib/disclosure.mjs';
 import Base from '../layouts/Base.astro';
 import { sayings } from '../lib/sayings.mjs';
 const rows = sayings();
@@ -17,4 +19,5 @@ const voices = new Set(rows.map((r) => r.by)).size;
 			</li>
 		))}
 	</ul>
+	<Disclosure lang="en" file={PAGE_SOURCES['/sayings']} />
 </Base>

@@ -1,4 +1,6 @@
 ---
+import Disclosure from '../components/Disclosure.astro';
+import { PAGE_SOURCES } from '../lib/disclosure.mjs';
 import Base from '../layouts/Base.astro';
 import { absoluteUrl, DISCOVERY_LINKS } from '../lib/site.mjs';
 
@@ -143,4 +145,5 @@ curl -sI -H 'Accept: text/markdown' https://emin.de/ | grep -iE 'content-type|va
 		The site's source is <a href="https://github.com/eminogrande/emin-de">on GitHub</a>, MIT licensed, so the
 		implementation of every surface above is readable.
 	</p>
+	<Disclosure lang="en" file={PAGE_SOURCES['/agent-ready']} />
 </Base>

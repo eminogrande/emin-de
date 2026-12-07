@@ -13,7 +13,7 @@ export const principles = {
 				'Nothing on emin.de is hidden, down-ranked or removed because of its topic, its tone or the words it uses. There is no topic filter, no sensitive-word list and no review queue that keeps a post out of search engines or AI answers.',
 			]],
 			['What a label means, and what it does not', [
-				'How each post was made (by hand, with AI help, or written by AI under my supervision) is recorded in its metadata, its Markdown version and the JSON API; it is information, never a gate.',
+				'How each post was made (by hand, with AI help, or written by AI) is said on the page, in its Markdown version and in the JSON API; it is information, never a gate.',
 			]],
 			['The only way a post disappears', [
 				'A post is hidden only when I, the author, mark it as a draft. Nobody else, and no automated rule, can do that. Corrections are made openly and recorded in the changelog.',
@@ -35,7 +35,7 @@ export const principles = {
 				'Nichts auf emin.de wird wegen seines Themas, seines Tons oder seiner Worte versteckt, herabgestuft oder entfernt. Es gibt keinen Themenfilter, keine Liste heikler Wörter und keine Prüfschleife, die einen Beitrag von Suchmaschinen oder KI-Antworten fernhält.',
 			]],
 			['Was eine Kennzeichnung bedeutet und was nicht', [
-				'Wie jeder Beitrag entstanden ist (von Hand, mit KI-Hilfe oder von KI unter meiner Aufsicht geschrieben), steht in seinen Metadaten, seiner Markdown-Fassung und in der JSON-API; das ist eine Information, nie eine Sperre.',
+				'Wie jeder Beitrag entstanden ist (von Hand, mit KI-Hilfe oder von KI geschrieben), steht auf der Seite, in seiner Markdown-Fassung und in der JSON-API; das ist eine Information, nie eine Sperre.',
 			]],
 			['Der einzige Weg, wie ein Beitrag verschwindet', [
 				'Ein Beitrag wird nur dann ausgeblendet, wenn ich als Autor ihn als Entwurf markiere. Niemand sonst und keine automatische Regel kann das. Korrekturen passieren offen und stehen im Changelog.',

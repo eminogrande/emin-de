@@ -1,4 +1,6 @@
 ---
+import Disclosure from '../components/Disclosure.astro';
+import { PAGE_SOURCES } from '../lib/disclosure.mjs';
 import Base from '../layouts/Base.astro';
 import { principles } from '../content/principles.mjs';
 const lang = 'en';
@@ -15,4 +17,5 @@ const alternates = [{ lang: 'en', path: '/principles' }, { lang: 'de', path: '/d
 			{paras.map((text) => <p>{text}</p>)}
 		</section>
 	))}
+	<Disclosure lang={lang} file={PAGE_SOURCES['/principles']} />
 </Base>

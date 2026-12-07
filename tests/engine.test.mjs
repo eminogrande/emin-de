@@ -10,6 +10,8 @@ import { execFileSync } from 'node:child_process';
 import { loadContent } from '../src/lib/content-build.mjs';
 import { DISCOVERY_LINKS } from '../src/lib/site.mjs';
 import config from '../site.config.mjs';
+import { tr } from '../src/lib/paths.mjs';
+import { MISTAKE } from '../src/lib/disclosure.mjs';
 import * as policy from '../scripts/lib/front-matter-policy.mjs';
 
 const dist = (p) => path.join('dist', p);
@@ -81,7 +83,8 @@ test('every post has HTML, Markdown mirror, OG image', () => {
 		assert.ok(existsSync(dist(post.translatedFrom ? `og/${post.translatedFrom}.png` : `og/${post.lang}/${post.slug}.png`)), `og for ${post.slug}`);
 		const md = read(`${post.path.slice(1)}/index.md`);
 		assert.match(md, new RegExp(`^# ${post.title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`));
-		assert.match(md, /Provenance: (transcript|written|ai_generated|human|mixed|unknown)\./);
+		assert.match(md, new RegExp(`https://github\\.com/eminogrande/emin-de/edit/main/${post.file.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`));
+		assert.ok(!/Provenance:|AI-assisted:|Reviewed by a human|reviewed_by_human/.test(md), `${post.path} mirror prints a raw flag`);
 	}
 });
 
@@ -174,7 +177,7 @@ test('honest bylines: AI desk is machine-labelled, never a Person, and loader en
 	assert.ok(!/AI-written, human-supervised|not yet reviewed|class="badge|class="ai-label/.test(visible), 'no visible AI callout');
 	const blog = ld(html).find((s) => s['@type'] === 'BlogPosting');
 	assert.equal(blog.author['@type'], 'Organization');
-	assert.equal(blog.creativeWorkStatus, 'AI-written, human-supervised: not yet reviewed');
+	assert.equal(blog.creativeWorkStatus, 'AI-written');
 	const desk = read('author/ai-desk/index.html');
 	assert.ok(!/Not a person, no invented biography/.test(desk), 'no callout on the AI desk page');
 	// No photo or portrait OF the desk (post covers in the list are fine).
@@ -396,11 +399,15 @@ test('import policy: provenance is metadata, never a gate; ai_generated is machi
 	if (ai) {
 		const html = read(`${ai.path.slice(1)}/index.html`);
 		const blog = ld(html).find((x) => x['@type'] === 'BlogPosting');
-		assert.equal(blog.creativeWorkStatus, 'AI-written, human-supervised: not yet reviewed', 'label stays in schema');
+		assert.equal(blog.creativeWorkStatus, 'AI-written', 'label stays in schema');
 		assert.ok(!/not yet reviewed/.test(html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<head>[\s\S]*?<\/head>/, '')), 'never visible');
 	}
 	const mixed = graph.posts.find((p) => p.provenance === 'mixed');
-	if (mixed) assert.match(read(`${mixed.path.slice(1)}/index.md`), /Provenance: mixed\./);
+	if (mixed) {
+		const md = read(`${mixed.path.slice(1)}/index.md`);
+		assert.ok(md.includes(tr(mixed.lang, 'AI helped write and edit this text.')), `${mixed.path} mirror`);
+		assert.ok(md.includes(tr(mixed.lang, MISTAKE)), `${mixed.path} mirror`);
+	}
 	const guest = graph.posts.find((p) => p.author === 'guest');
 	if (guest) {
 		const html = read(`${guest.path.slice(1)}/index.html`);
