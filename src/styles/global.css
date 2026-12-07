@@ -127,7 +127,7 @@ a.eyebrow:hover, a.kicker:hover { color: var(--heading); }
 .lang-menu summary { list-style: none; cursor: pointer; color: var(--ink); padding-block: 0.5rem; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 0.25em; }
 .lang-menu summary::-webkit-details-marker { display: none; }
 .lang-menu summary::after { content: ' ▾'; color: var(--accent); }
-.lang-menu ul { position: absolute; inset-inline-end: 0; top: 100%; z-index: 10; margin: 0; padding: 0.5rem 1rem; list-style: none; background: var(--paper); box-shadow: 0 0.5rem 1.5rem rgb(0 43 54 / 0.12); min-width: 12rem; max-width: calc(100vw - 2.5rem); }
+.lang-menu ul { position: absolute; left: 0; top: 100%; z-index: 10; margin: 0; padding: 0.5rem 1rem; list-style: none; background: var(--paper); box-shadow: 0 0.5rem 1.5rem rgb(0 43 54 / 0.12); min-width: 12rem; max-width: calc(100vw - 2.5rem); }
 .lang-menu li a { display: block; padding-block: 0.35rem; }
 .lang-menu li a[aria-current='true'] { color: var(--heading); font-weight: 700; }
 .machine-translation { color: var(--muted); }
