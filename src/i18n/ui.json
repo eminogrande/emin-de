@@ -352,7 +352,15 @@
   "theme.culture": "文化",
   "author.ai-desk.label": "AI 撰写",
   "author.ai-desk.description": "一个 AI 写作台，不是真人。",
-  "author.guest.label": "客座文章，转载"
+  "author.guest.label": "客座文章，转载",
+  "Written by {name}.": "作者：{name}。",
+  "Written by {name} from a dictated voice note.": "本文由 {name} 根据口述语音笔记撰写。",
+  "Written by {name}, an AI writing desk, not a person.": "本文由 {name} 撰写，它是一个 AI 写作工具，并非真人。",
+  "Written by {name}, republished here.": "作者：{name}，此处为转载。",
+  "AI transcribed and lightly edited it and added sources.": "AI 转录了内容，稍作编辑，并补充了来源。",
+  "AI helped write and edit this text.": "AI 协助撰写和编辑了本文。",
+  "AI can make mistakes.": "AI 可能出错。",
+  "Found an error? Edit this page on GitHub": "发现错误？去 GitHub 编辑此页"
  },
  "hi": {
   "Home": "होम",
@@ -465,7 +473,15 @@
   "theme.culture": "संस्कृति",
   "author.ai-desk.label": "AI द्वारा लिखित",
   "author.ai-desk.description": "एक AI लेखन डेस्क, कोई व्यक्ति नहीं।",
-  "author.guest.label": "अतिथि पाठ, पुनः प्रकाशित"
+  "author.guest.label": "अतिथि पाठ, पुनः प्रकाशित",
+  "Written by {name}.": "{name} ने लिखा।",
+  "Written by {name} from a dictated voice note.": "{name} ने बोलकर रिकॉर्ड किए गए वॉइस नोट से लिखा।",
+  "Written by {name}, an AI writing desk, not a person.": "{name} ने लिखा, यह एक AI राइटिंग डेस्क है, कोई इंसान नहीं।",
+  "Written by {name}, republished here.": "{name} ने लिखा, यहाँ दोबारा पब्लिश किया गया।",
+  "AI transcribed and lightly edited it and added sources.": "AI ने इसे ट्रांसक्राइब किया, हल्की एडिटिंग की और सोर्स जोड़े।",
+  "AI helped write and edit this text.": "इस टेक्स्ट को लिखने और एडिट करने में AI ने मदद की।",
+  "AI can make mistakes.": "AI गलतियाँ कर सकता है।",
+  "Found an error? Edit this page on GitHub": "कोई गलती मिली? इस पेज को GitHub पर एडिट करो"
  },
  "es": {
   "Home": "Inicio",
@@ -578,7 +594,15 @@
   "theme.culture": "Cultura",
   "author.ai-desk.label": "Escrito por IA",
   "author.ai-desk.description": "Un escritorio de redacción de IA, no una persona.",
-  "author.guest.label": "Texto de invitado, republicado"
+  "author.guest.label": "Texto de invitado, republicado",
+  "Written by {name}.": "Escrito por {name}.",
+  "Written by {name} from a dictated voice note.": "Escrito por {name} a partir de una nota de voz dictada.",
+  "Written by {name}, an AI writing desk, not a person.": "Escrito por {name}, un taller de escritura con IA, no una persona.",
+  "Written by {name}, republished here.": "Escrito por {name}, republicado aquí.",
+  "AI transcribed and lightly edited it and added sources.": "La IA lo transcribió, lo editó ligeramente y añadió fuentes.",
+  "AI helped write and edit this text.": "La IA ayudó a escribir y editar este texto.",
+  "AI can make mistakes.": "La IA puede cometer errores.",
+  "Found an error? Edit this page on GitHub": "¿Encontraste un error? Edita esta página en GitHub"
  },
  "ar": {
   "Home": "الرئيسية",
@@ -691,7 +715,15 @@
   "theme.culture": "الثقافة",
   "author.ai-desk.label": "مكتوب بالذكاء الاصطناعي",
   "author.ai-desk.description": "مكتب كتابة بالذكاء الاصطناعي، وليس شخصاً.",
-  "author.guest.label": "نص ضيف، أعيد نشره"
+  "author.guest.label": "نص ضيف، أعيد نشره",
+  "Written by {name}.": "بقلم {name}.",
+  "Written by {name} from a dictated voice note.": "بقلم {name}، استنادًا إلى ملاحظة صوتية مُملاة.",
+  "Written by {name}, an AI writing desk, not a person.": "بقلم {name}، مكتب كتابة بالذكاء الاصطناعي، لا شخص حقيقي.",
+  "Written by {name}, republished here.": "بقلم {name}، وأُعيد نشره هنا.",
+  "AI transcribed and lightly edited it and added sources.": "نسخه الذكاء الاصطناعي وحرّره بإيجاز وأضاف المصادر.",
+  "AI helped write and edit this text.": "ساعد الذكاء الاصطناعي في كتابة هذا النص وتحريره.",
+  "AI can make mistakes.": "قد يخطئ الذكاء الاصطناعي.",
+  "Found an error? Edit this page on GitHub": "وجدت خطأ؟ عدّل هذه الصفحة على GitHub"
  },
  "fr": {
   "Home": "Accueil",
@@ -804,7 +836,15 @@
   "theme.culture": "Culture",
   "author.ai-desk.label": "Écrit par IA",
   "author.ai-desk.description": "Un bureau de rédaction IA, pas une personne.",
-  "author.guest.label": "Texte d'invité, republié"
+  "author.guest.label": "Texte d'invité, republié",
+  "Written by {name}.": "Écrit par {name}.",
+  "Written by {name} from a dictated voice note.": "Écrit par {name} à partir d’une note vocale dictée.",
+  "Written by {name}, an AI writing desk, not a person.": "Écrit par {name}, un atelier d’écriture IA, pas une personne.",
+  "Written by {name}, republished here.": "Écrit par {name}, republié ici.",
+  "AI transcribed and lightly edited it and added sources.": "L’IA l’a transcrit, légèrement retouché et a ajouté des sources.",
+  "AI helped write and edit this text.": "L’IA a aidé à écrire et à corriger ce texte.",
+  "AI can make mistakes.": "L’IA peut se tromper.",
+  "Found an error? Edit this page on GitHub": "Une erreur ? Modifie cette page sur GitHub"
  },
  "bn": {
   "Home": "হোম",
@@ -917,7 +957,15 @@
   "theme.culture": "সংস্কৃতি",
   "author.ai-desk.label": "AI-লিখিত",
   "author.ai-desk.description": "একটি AI লেখার ডেস্ক, মানুষ নয়।",
-  "author.guest.label": "অতিথি লেখা, পুনঃপ্রকাশিত"
+  "author.guest.label": "অতিথি লেখা, পুনঃপ্রকাশিত",
+  "Written by {name}.": "{name} লিখেছেন।",
+  "Written by {name} from a dictated voice note.": "{name} লিখেছেন, একটা বলে রেকর্ড করা ভয়েস নোট থেকে।",
+  "Written by {name}, an AI writing desk, not a person.": "{name} লিখেছে, এটা একটা AI লেখার ডেস্ক, কোনো মানুষ না।",
+  "Written by {name}, republished here.": "{name} লিখেছেন, এখানে আবার ছাপা হলো।",
+  "AI transcribed and lightly edited it and added sources.": "AI এটা ট্রান্সক্রাইব করেছে, হালকা এডিট করেছে আর সোর্স যোগ করেছে।",
+  "AI helped write and edit this text.": "লেখাটা লিখতে আর এডিট করতে AI সাহায্য করেছে।",
+  "AI can make mistakes.": "AI ভুল করতে পারে।",
+  "Found an error? Edit this page on GitHub": "ভুল পেয়েছেন? GitHub-এ এই পেজটা এডিট করুন"
  },
  "pt": {
   "Home": "Início",
@@ -1030,7 +1078,15 @@
   "theme.culture": "Cultura",
   "author.ai-desk.label": "Escrito por IA",
   "author.ai-desk.description": "Uma mesa de redação de IA, não uma pessoa.",
-  "author.guest.label": "Texto de convidado, republicado"
+  "author.guest.label": "Texto de convidado, republicado",
+  "Written by {name}.": "Escrito por {name}.",
+  "Written by {name} from a dictated voice note.": "Escrito por {name} a partir de uma nota de voz.",
+  "Written by {name}, an AI writing desk, not a person.": "Escrito por {name}, um assistente de escrita com IA, não uma pessoa.",
+  "Written by {name}, republished here.": "Escrito por {name} e republicado aqui.",
+  "AI transcribed and lightly edited it and added sources.": "A IA transcreveu o áudio, fez uma edição leve e adicionou as fontes.",
+  "AI helped write and edit this text.": "A IA ajudou a escrever e a editar este texto.",
+  "AI can make mistakes.": "A IA pode errar.",
+  "Found an error? Edit this page on GitHub": "Achou um erro? Edite esta página no GitHub"
  },
  "id": {
   "Home": "Beranda",
@@ -1143,7 +1199,15 @@
   "theme.culture": "Budaya",
   "author.ai-desk.label": "Ditulis AI",
   "author.ai-desk.description": "Meja redaksi AI, bukan orang.",
-  "author.guest.label": "Teks tamu, diterbitkan ulang"
+  "author.guest.label": "Teks tamu, diterbitkan ulang",
+  "Written by {name}.": "Ditulis oleh {name}.",
+  "Written by {name} from a dictated voice note.": "Ditulis oleh {name} dari catatan suara yang didiktekan.",
+  "Written by {name}, an AI writing desk, not a person.": "Ditulis oleh {name}, sebuah asisten penulisan AI, bukan orang.",
+  "Written by {name}, republished here.": "Ditulis oleh {name}, diterbitkan ulang di sini.",
+  "AI transcribed and lightly edited it and added sources.": "AI mentranskripsikannya, mengeditnya sedikit, dan menambahkan sumber.",
+  "AI helped write and edit this text.": "AI membantu menulis dan mengedit teks ini.",
+  "AI can make mistakes.": "AI bisa salah.",
+  "Found an error? Edit this page on GitHub": "Menemukan kesalahan? Edit halaman ini di GitHub"
  },
  "ur": {
   "Home": "ہوم",
@@ -1256,7 +1320,15 @@
   "theme.culture": "ثقافت",
   "author.ai-desk.label": "AI کی تحریر",
   "author.ai-desk.description": "ایک AI تحریری ڈیسک، کوئی شخص نہیں۔",
-  "author.guest.label": "مہمان کا متن، دوبارہ شائع شدہ"
+  "author.guest.label": "مہمان کا متن، دوبارہ شائع شدہ",
+  "Written by {name}.": "لکھنے والے: {name}",
+  "Written by {name} from a dictated voice note.": "{name} نے ایک آواز نوٹ سے لکھا۔",
+  "Written by {name}, an AI writing desk, not a person.": "لکھنے والے: {name}، ایک AI رائٹنگ ڈیسک، انسان نہیں",
+  "Written by {name}, republished here.": "لکھنے والے: {name}، یہاں دوبارہ شائع کیا گیا۔",
+  "AI transcribed and lightly edited it and added sources.": "AI نے اسے ٹرانسکرائب کیا، ہلکی سی ایڈیٹنگ کی اور ذرائع شامل کیے۔",
+  "AI helped write and edit this text.": "اس متن کو لکھنے اور ایڈیٹ کرنے میں AI نے مدد کی۔",
+  "AI can make mistakes.": "AI غلطیاں کر سکتا ہے۔",
+  "Found an error? Edit this page on GitHub": "کوئی غلطی ملی؟ اس صفحے کو GitHub پر ایڈیٹ کریں"
  },
  "ru": {
   "Home": "Главная",
@@ -1369,7 +1441,15 @@
   "theme.culture": "Культура",
   "author.ai-desk.label": "Написано ИИ",
   "author.ai-desk.description": "ИИ-редакция, не человек.",
-  "author.guest.label": "Гостевой текст, переиздан"
+  "author.guest.label": "Гостевой текст, переиздан",
+  "Written by {name}.": "Автор: {name}.",
+  "Written by {name} from a dictated voice note.": "Автор: {name}, по надиктованной голосовой заметке.",
+  "Written by {name}, an AI writing desk, not a person.": "Автор: {name}, ИИ-редакция, а не человек.",
+  "Written by {name}, republished here.": "Автор: {name}, перепечатано здесь.",
+  "AI transcribed and lightly edited it and added sources.": "ИИ расшифровал её, слегка отредактировал и добавил источники.",
+  "AI helped write and edit this text.": "ИИ помогал писать и редактировать этот текст.",
+  "AI can make mistakes.": "ИИ может ошибаться.",
+  "Found an error? Edit this page on GitHub": "Нашли ошибку? Отредактируйте эту страницу на GitHub"
  },
  "ja": {
   "Home": "ホーム",
@@ -1482,7 +1562,15 @@
   "theme.culture": "文化",
   "author.ai-desk.label": "AIが執筆",
   "author.ai-desk.description": "AIの執筆デスクで、人間じゃない。",
-  "author.guest.label": "ゲストテキスト、転載"
+  "author.guest.label": "ゲストテキスト、転載",
+  "Written by {name}.": "著者: {name}",
+  "Written by {name} from a dictated voice note.": "著者: {name}。音声メモの口述をもとに執筆",
+  "Written by {name}, an AI writing desk, not a person.": "著者: {name}。人間ではなく、AIライティングデスクによる執筆",
+  "Written by {name}, republished here.": "著者: {name}。ここに転載",
+  "AI transcribed and lightly edited it and added sources.": "AIが文字起こしと軽い編集を行い、出典を追加しました",
+  "AI helped write and edit this text.": "AIがこの文章の執筆と編集を手伝いました",
+  "AI can make mistakes.": "AIは間違えることがあります",
+  "Found an error? Edit this page on GitHub": "間違いを見つけたら、GitHubでこのページを編集"
  },
  "mr": {
   "Home": "होम",
@@ -1595,7 +1683,15 @@
   "theme.culture": "कल्चर",
   "author.ai-desk.label": "AI नं लिहिलेलं",
   "author.ai-desk.description": "AI रायटिंग डेस्क, माणूस नाही.",
-  "author.guest.label": "गेस्ट मजकूर, पुन्हा प्रकाशित"
+  "author.guest.label": "गेस्ट मजकूर, पुन्हा प्रकाशित",
+  "Written by {name}.": "{name} यांनी लिहिले.",
+  "Written by {name} from a dictated voice note.": "{name} यांनी बोलून रेकॉर्ड केलेल्या व्हॉइस नोटमधून लिहिले.",
+  "Written by {name}, an AI writing desk, not a person.": "{name} हे एक AI लेखन साधन आहे, माणूस नाही.",
+  "Written by {name}, republished here.": "{name} यांनी लिहिलेले, इथे पुन्हा प्रकाशित केलेले.",
+  "AI transcribed and lightly edited it and added sources.": "AI ने हे ट्रान्सक्राइब केले, थोडे संपादित केले आणि स्रोत जोडले.",
+  "AI helped write and edit this text.": "हा मजकूर लिहिण्यात आणि संपादित करण्यात AI ने मदत केली.",
+  "AI can make mistakes.": "AI चुका करू शकते.",
+  "Found an error? Edit this page on GitHub": "चूक सापडली? GitHub वर हे पान संपादित करा"
  },
  "vi": {
   "Home": "Trang chủ",
@@ -1708,7 +1804,15 @@
   "theme.culture": "Văn hóa",
   "author.ai-desk.label": "AI viết",
   "author.ai-desk.description": "Một bàn viết AI, không phải con người.",
-  "author.guest.label": "Văn bản khách, đăng lại"
+  "author.guest.label": "Văn bản khách, đăng lại",
+  "Written by {name}.": "Viết bởi {name}.",
+  "Written by {name} from a dictated voice note.": "Viết bởi {name} theo lời đọc trong ghi chú giọng nói.",
+  "Written by {name}, an AI writing desk, not a person.": "Viết bởi {name}, một đội ngũ viết AI, không phải một người.",
+  "Written by {name}, republished here.": "Viết bởi {name}, được đăng lại ở đây.",
+  "AI transcribed and lightly edited it and added sources.": "AI đã phiên âm, chỉnh sửa nhẹ và thêm nguồn.",
+  "AI helped write and edit this text.": "AI đã giúp viết và chỉnh bài này.",
+  "AI can make mistakes.": "AI có thể sai.",
+  "Found an error? Edit this page on GitHub": "Thấy lỗi? Sửa trang này trên GitHub"
  },
  "te": {
   "Home": "హోమ్",
@@ -1821,7 +1925,15 @@
   "theme.culture": "కల్చర్",
   "author.ai-desk.label": "AI రాసింది",
   "author.ai-desk.description": "ఇది ఒక AI రైటింగ్ డెస్క్, మనిషి కాదు.",
-  "author.guest.label": "గెస్ట్ టెక్స్ట్, రీపబ్లిష్ చేశారు"
+  "author.guest.label": "గెస్ట్ టెక్స్ట్, రీపబ్లిష్ చేశారు",
+  "Written by {name}.": "{name} రాశారు.",
+  "Written by {name} from a dictated voice note.": "{name} చెప్పిన వాయిస్ నోట్ నుండి రాశారు.",
+  "Written by {name}, an AI writing desk, not a person.": "{name} రాశారు, ఇది ఒక AI రైటింగ్ డెస్క్, మనిషి కాదు.",
+  "Written by {name}, republished here.": "{name} రాశారు, ఇక్కడ మళ్లీ ప్రచురించబడింది.",
+  "AI transcribed and lightly edited it and added sources.": "AI దీన్ని ట్రాన్స్‌క్రైబ్ చేసి, కొద్దిగా ఎడిట్ చేసి, సోర్సులు జోడించింది.",
+  "AI helped write and edit this text.": "ఈ టెక్స్ట్ రాయడంలో మరియు ఎడిట్ చేయడంలో AI సహాయపడింది.",
+  "AI can make mistakes.": "AI తప్పులు చేయవచ్చు.",
+  "Found an error? Edit this page on GitHub": "తప్పు కనిపించిందా? GitHubలో ఈ పేజీని ఎడిట్ చేయండి"
  },
  "sw": {
   "Home": "Nyumbani",
@@ -1934,7 +2046,15 @@
   "theme.culture": "Utamaduni",
   "author.ai-desk.label": "Imeandikwa na AI",
   "author.ai-desk.description": "Dawati la uandishi la AI, si mtu.",
-  "author.guest.label": "Maandishi ya mgeni, yamechapishwa tena"
+  "author.guest.label": "Maandishi ya mgeni, yamechapishwa tena",
+  "Written by {name}.": "Imeandikwa na {name}.",
+  "Written by {name} from a dictated voice note.": "Imeandikwa na {name} kutoka kwenye ujumbe wa sauti uliotamkwa.",
+  "Written by {name}, an AI writing desk, not a person.": "Imeandikwa na {name}, chombo cha kuandika cha AI, si mtu.",
+  "Written by {name}, republished here.": "Imeandikwa na {name}, imechapishwa tena hapa.",
+  "AI transcribed and lightly edited it and added sources.": "AI imeandika kwa herufi, imehariri kidogo na kuongeza vyanzo.",
+  "AI helped write and edit this text.": "AI imesaidia kuandika na kuhariri maandishi haya.",
+  "AI can make mistakes.": "AI inaweza kufanya makosa.",
+  "Found an error? Edit this page on GitHub": "Umeona kosa? Hariri ukurasa huu kwenye GitHub"
  },
  "ha": {
   "Home": "Gida",
@@ -2047,7 +2167,15 @@
   "theme.culture": "Al'ada",
   "author.ai-desk.label": "AI ya rubuta",
   "author.ai-desk.description": "Ofishin rubutu na AI, ba mutum ba ne.",
-  "author.guest.label": "Rubutun baƙo, an sake bugawa"
+  "author.guest.label": "Rubutun baƙo, an sake bugawa",
+  "Written by {name}.": "{name} ne ya rubuta.",
+  "Written by {name} from a dictated voice note.": "{name} ne ya rubuta daga bayanin murya da ya yi.",
+  "Written by {name}, an AI writing desk, not a person.": "{name} ne ya rubuta, wata manhaja ta AI ce, ba mutum ba.",
+  "Written by {name}, republished here.": "{name} ne ya rubuta, an sake bugawa a nan.",
+  "AI transcribed and lightly edited it and added sources.": "AI ne ya canza magana zuwa rubutu, ya yi ɗan gyara, kuma ya ƙara tushen bayani.",
+  "AI helped write and edit this text.": "AI ya taimaka wajen rubuta da gyara wannan rubutun.",
+  "AI can make mistakes.": "AI na iya yin kuskure.",
+  "Found an error? Edit this page on GitHub": "Ka ga kuskure? Gyara wannan shafin a GitHub"
  },
  "tr": {
   "Home": "Ana Sayfa",
@@ -2160,7 +2288,15 @@
   "theme.culture": "Kültür",
   "author.ai-desk.label": "AI yazdı",
   "author.ai-desk.description": "Bir AI yazı masası, insan değil.",
-  "author.guest.label": "Konuk yazı, yeniden yayınlandı"
+  "author.guest.label": "Konuk yazı, yeniden yayınlandı",
+  "Written by {name}.": "Yazan: {name}.",
+  "Written by {name} from a dictated voice note.": "Dikte edilmiş sesli nottan yazan: {name}.",
+  "Written by {name}, an AI writing desk, not a person.": "Yazan: {name}, bir yapay zeka yazı asistanı, insan değil.",
+  "Written by {name}, republished here.": "Yazan: {name}, burada yeniden yayınlandı.",
+  "AI transcribed and lightly edited it and added sources.": "Yapay zeka yazıya döktü, hafifçe düzenledi ve kaynak ekledi.",
+  "AI helped write and edit this text.": "Bu metni yazarken ve düzenlerken yapay zekadan yardım alındı.",
+  "AI can make mistakes.": "Yapay zeka hata yapabilir.",
+  "Found an error? Edit this page on GitHub": "Bir hata mı buldun? Bu sayfayı GitHub’da düzenle"
  },
  "ta": {
   "Home": "முகப்பு",
@@ -2273,7 +2409,15 @@
   "theme.culture": "கலாச்சாரம்",
   "author.ai-desk.label": "AI எழுதியது",
   "author.ai-desk.description": "இது ஒரு AI எழுதும் மேசை, மனிதன் இல்லை.",
-  "author.guest.label": "விருந்தினர் எழுத்து, மீள்பதிப்பு"
+  "author.guest.label": "விருந்தினர் எழுத்து, மீள்பதிப்பு",
+  "Written by {name}.": "{name} எழுதியது.",
+  "Written by {name} from a dictated voice note.": "{name} சொல்லி அனுப்பிய voice note-ல இருந்து எழுதியது.",
+  "Written by {name}, an AI writing desk, not a person.": "{name} எழுதியது, இது ஒரு AI writing desk, ஆள் இல்ல.",
+  "Written by {name}, republished here.": "{name} எழுதியது, இங்கே மறுபிரசுரம்.",
+  "AI transcribed and lightly edited it and added sources.": "AI அதை transcribe பண்ணி, கொஞ்சம் edit பண்ணி, sources-ஐயும் சேர்த்தது.",
+  "AI helped write and edit this text.": "இந்த text-ஐ எழுதவும் edit பண்ணவும் AI உதவி செய்தது.",
+  "AI can make mistakes.": "AI-க்கும் தப்பு வரலாம்.",
+  "Found an error? Edit this page on GitHub": "தப்பு கண்டுபிடிச்சீங்களா? இந்த page-ஐ GitHub-ல edit பண்ணுங்க"
  },
  "tl": {
   "Home": "Home",
@@ -2386,7 +2530,15 @@
   "theme.culture": "Kultura",
   "author.ai-desk.label": "Isinulat ng AI",
   "author.ai-desk.description": "Isang AI writing desk, hindi tao.",
-  "author.guest.label": "Teksto ng bisita, muling inilathala"
+  "author.guest.label": "Teksto ng bisita, muling inilathala",
+  "Written by {name}.": "Sinulat ni {name}.",
+  "Written by {name} from a dictated voice note.": "Sinulat ni {name} mula sa diniktang voice note.",
+  "Written by {name}, an AI writing desk, not a person.": "Sinulat ni {name}, isang AI writing desk, hindi tao.",
+  "Written by {name}, republished here.": "Sinulat ni {name}, muling inilathala dito.",
+  "AI transcribed and lightly edited it and added sources.": "Na-transcribe ito ng AI, bahagyang in-edit, at dinagdagan ng mga source.",
+  "AI helped write and edit this text.": "Tinulungan ng AI sa pagsulat at pag-edit ng text na ito.",
+  "AI can make mistakes.": "Maaaring magkamali ang AI.",
+  "Found an error? Edit this page on GitHub": "May nakitang mali? I-edit ang page na ito sa GitHub"
  },
  "uk": {
   "Home": "Головна",
@@ -2499,7 +2651,15 @@
   "theme.culture": "Культура",
   "author.ai-desk.label": "Написано ШІ",
   "author.ai-desk.description": "ШІ-редакція, не людина.",
-  "author.guest.label": "Гостьовий текст, передрук"
+  "author.guest.label": "Гостьовий текст, передрук",
+  "Written by {name}.": "Написав {name}.",
+  "Written by {name} from a dictated voice note.": "Написав {name} на основі надиктованої голосової нотатки.",
+  "Written by {name}, an AI writing desk, not a person.": "Написав {name}, ШІ-редакція, а не людина.",
+  "Written by {name}, republished here.": "Написав {name}, тут передруковано.",
+  "AI transcribed and lightly edited it and added sources.": "ШІ транскрибував, трохи відредагував і додав джерела.",
+  "AI helped write and edit this text.": "ШІ допомагав писати та редагувати цей текст.",
+  "AI can make mistakes.": "ШІ може помилятися.",
+  "Found an error? Edit this page on GitHub": "Знайшли помилку? Відредагуйте цю сторінку на GitHub"
  },
  "sl": {
   "Home": "Domov",
@@ -2612,7 +2772,15 @@
   "theme.culture": "Kultura",
   "author.ai-desk.label": "Napisala AI",
   "author.ai-desk.description": "AI pisalna miza, ne človek.",
-  "author.guest.label": "Gostujoče besedilo, ponovno objavljeno"
+  "author.guest.label": "Gostujoče besedilo, ponovno objavljeno",
+  "Written by {name}.": "Napisal(a) {name}.",
+  "Written by {name} from a dictated voice note.": "Napisal(a) {name} iz narekovanega glasovnega zapiska.",
+  "Written by {name}, an AI writing desk, not a person.": "Napisal(a) {name}, AI pisalno orodje, ne človek.",
+  "Written by {name}, republished here.": "Napisal(a) {name}, ponovno objavljeno tukaj.",
+  "AI transcribed and lightly edited it and added sources.": "AI je prepisal, rahlo uredil in dodal vire.",
+  "AI helped write and edit this text.": "AI je pomagal pisati in urediti to besedilo.",
+  "AI can make mistakes.": "AI lahko naredi napake.",
+  "Found an error? Edit this page on GitHub": "Si našel(a) napako? Uredi to stran na GitHubu"
  },
  "sq": {
   "Home": "Kryefaqja",
@@ -2725,6 +2893,14 @@
   "theme.culture": "Kulturë",
   "author.ai-desk.label": "Shkruar nga AI",
   "author.ai-desk.description": "Një tavolinë shkrimi AI, jo një person.",
-  "author.guest.label": "Tekst i ftuar, ripublikuar"
+  "author.guest.label": "Tekst i ftuar, ripublikuar",
+  "Written by {name}.": "Shkruar nga {name}.",
+  "Written by {name} from a dictated voice note.": "Shkruar nga {name} nga një shënim zanor i diktuar.",
+  "Written by {name}, an AI writing desk, not a person.": "Shkruar nga {name}, një shërbim shkrimi AI, jo një person.",
+  "Written by {name}, republished here.": "Shkruar nga {name}, ripublikuar këtu.",
+  "AI transcribed and lightly edited it and added sources.": "AI e transkriptoi, e redaktoi lehtë dhe shtoi burime.",
+  "AI helped write and edit this text.": "AI ndihmoi në shkrimin dhe redaktimin e këtij teksti.",
+  "AI can make mistakes.": "AI mund të gabojë.",
+  "Found an error? Edit this page on GitHub": "Gjete një gabim? Redaktoje këtë faqe në GitHub"
  }
 }
