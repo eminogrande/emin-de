@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/the-2020-investment-protocol-a-crisis-management-case-study/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 217
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/the-2020-investment-protocol-a-crisis-management-case-study/"
 tldr:
   - "On day 12 of the 2020 lockdown I wrote down an investment plan with a 10-year horizon, so I would not decide on emotions."

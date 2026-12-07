@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/how-foreigners-can-acquire-land-in-zanzibar-a-complete-guide-to-99-year-leases/01-be4832e4.jpeg"
-voice_check:
-  em_dash: 0
-  unobserved: 98
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/how-foreigners-can-acquire-land-in-zanzibar-a-complete-guide-to-99-year-leases-074d0bbe6ce5"
 tldr:
   - "Foreigners can't own land outright in Zanzibar, but they can get a 99-year lease."

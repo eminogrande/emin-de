@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 14
-  unobserved: 137
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/from-berlin-to-zanzibar-emin-mahrt-on-nightlife-community-and-why-not-club-d9addf4469f8"
 tldr:
   - "Berlin's underground scene between 2009 and 2014 shaped everything I've built since."

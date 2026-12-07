@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/drugs-as-amplifiers-the-hidden-symphony-of-human-emotion/01-b7a4f990.png"
-voice_check:
-  em_dash: 6
-  unobserved: 351
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/drugs-as-amplifiers-the-hidden-symphony-of-human-emotion-20e45efd0ee3"
 tldr:
   - "Drugs and alcohol act like amplifiers that pick for themselves which feeling gets loud."

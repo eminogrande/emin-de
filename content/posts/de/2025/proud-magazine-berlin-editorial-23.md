@@ -14,12 +14,6 @@ source: "medium"
 third_party_summary: false
 original_author: "Yara Dib (unverified)"
 cover: "../../../media/proud-magazine-berlin-editorial-23/01-9a8c51e6.png"
-voice_check:
-  em_dash: 4
-  unobserved: 51
-emin_check_pct: null
-voice_rewrite: "framing-only"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/proud-magazine-berlin-editorial-23-0e197b2c23b6"
 tldr:
   - "Editorial #23 aus dem proud magazine Berlin, geschrieben von Yara Dib, über Jugend, Träume und das Fallen."

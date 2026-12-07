@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 0
-  unobserved: 270
-emin_check_pct: 32
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/in-perpetual-motion-proud-moves-to-move-d-cf1971f53170"
 tldr:
   - "A 2010 proud magazine interview with Move D, the Heidelberg DJ and producer who made his first record in 1990."

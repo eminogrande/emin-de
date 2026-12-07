@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/nuri-wallet-ios-expo-app-mermaid-chart-of-the-architecture/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 83
-emin_check_pct: 45
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/nuri-wallet-ios-expo-app-mermaid-chart-of-the-architecture/"
 tldr:
   - "Nuri is a React Native Expo app that encrypts Bitcoin seeds with keys derived from WebAuthn passkeys via PRF."

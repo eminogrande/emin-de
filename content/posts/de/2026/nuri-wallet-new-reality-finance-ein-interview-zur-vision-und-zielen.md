@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 3
-  unobserved: 109
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/nuri-wallet-new-reality-finance-ein-interview-zur-vision-und-zielen-898d86b4d50c"
 tldr:
   - "Ein Interview mit mir selbst zum neuen Nuri."

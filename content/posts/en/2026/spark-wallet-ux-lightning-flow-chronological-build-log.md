@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/spark-wallet-ux-lightning-flow-chronological-build-log/cover.webp"
-voice_check:
-  em_dash: 8
-  unobserved: 69
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/spark-wallet-ux-lightning-flow-chronological-build-log/"
 tldr:
   - "I wanted the Spark wallet to look exactly like the existing Bitcoin screen, with minimal code and no duplicates."

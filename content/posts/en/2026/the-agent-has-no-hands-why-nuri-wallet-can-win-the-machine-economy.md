@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/the-agent-has-no-hands-why-nuri-wallet-can-win-the-machine-economy/01-cc1d4ff4.png"
-voice_check:
-  em_dash: 7
-  unobserved: 230
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/the-agent-has-no-hands-why-nuri-wallet-can-win-the-machine-economy-38876b2c2664"
 tldr:
   - "Max Levchin says the card payment interface may finally be up for renegotiation because of AI."

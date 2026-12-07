@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: true
 cover: "../../../media/sascha-hanse-on-protocols-and-their-importance-for-society/01-0ac4706d.png"
-voice_check:
-  em_dash: 0
-  unobserved: 28
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/sascha-hanse-on-protocols-and-their-importance-for-society-4eb9783e9338"
 tldr:
   - "Sascha Hanse argues protocols should be simple, hard to attack and inclusive, because they shape who has power."

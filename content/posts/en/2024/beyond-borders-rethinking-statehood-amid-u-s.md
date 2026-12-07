@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/beyond-borders-rethinking-statehood-amid-u-s/01-b4eb1cea.png"
-voice_check:
-  em_dash: 3
-  unobserved: 282
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/beyond-borders-rethinking-statehood-amid-u-s-f3f55c7ed13e"
 tldr:
   - "I'm pro-helping people in need, but I understand Elon Musk's argument that a state should run like a company."

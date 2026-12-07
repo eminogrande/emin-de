@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/ai-content-takeover-a-threat-to-future-ai-evolution/01-a0e0240f.png"
-voice_check:
-  em_dash: 0
-  unobserved: 140
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/ai-content-takeover-a-threat-to-future-ai-evolution-34d52118422e"
 tldr:
   - "AI content is flooding the internet, and future models risk training mostly on AI output."

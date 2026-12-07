@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/my-first-conversation-about-bitcoin-and-arbitrage-trading-a-look-back-from-2012/01-66725897.jpeg"
-voice_check:
-  em_dash: 0
-  unobserved: 105
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/my-first-conversation-about-bitcoin-and-arbitrage-trading-a-look-back-from-2012-to-2023-2cafe0d10c23"
 tldr:
   - "In 2012 my friend Julian explained Bitcoin exchanges and arbitrage trading to me, and I bought a burger at Room77 in Berlin for 1 Bitcoin."

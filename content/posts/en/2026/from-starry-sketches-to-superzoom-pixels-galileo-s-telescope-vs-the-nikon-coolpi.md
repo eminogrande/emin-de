@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/from-starry-sketches-to-superzoom-pixels-galileo-s-telescope-vs-the-nikon-coolpi/cover.webp"
-voice_check:
-  em_dash: 12
-  unobserved: 199
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/from-starry-sketches-to-superzoom-pixels-galileo-vs-nikon-p1000/"
 tldr:
   - "Galileo's 1610 telescope had a ~37 mm lens and ~20× magnification. The 2018 Nikon P1000 has a ~67 mm opening and a 3000mm equivalent zoom."

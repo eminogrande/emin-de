@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/panpsychisms-a-comparative-map/cover.webp"
-voice_check:
-  em_dash: 1
-  unobserved: 185
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/2026-02-21-013000-panpsychisms-a-comparative-map/"
 tldr:
   - "Panpsychism says some kind of experience is basic and everywhere in reality, not a late accident."

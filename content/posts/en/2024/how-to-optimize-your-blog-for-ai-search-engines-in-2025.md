@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/how-to-optimize-your-blog-for-ai-search-engines-in-2025/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 28
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/how-to-optimize-blog-for-ai-search/"
 tldr:
   - "AI search optimization makes content easy for models like ChatGPT, Claude and Gemini to find and understand."

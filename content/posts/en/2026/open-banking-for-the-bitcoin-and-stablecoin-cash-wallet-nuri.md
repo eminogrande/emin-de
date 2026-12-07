@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/open-banking-for-the-bitcoin-and-stablecoin-cash-wallet-nuri/01-7fd0f781.png"
-voice_check:
-  em_dash: 11
-  unobserved: 83
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/open-banking-for-the-bitcoin-and-stablecoin-cash-wallet-nuri-0e73a53c8949"
 tldr:
   - "Nuri is a self-custodial wallet, and its IBAN is a bridge: SEPA in mints stablecoins, SEPA out burns them."

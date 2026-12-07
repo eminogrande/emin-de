@@ -14,12 +14,6 @@ source: "medium"
 third_party_summary: false
 original_author: "Albert Einstein (transcript)"
 cover: "../../../media/einstein-the-immigration-and-naturalization-service-of-the-united-states/01-67eaf7ba.jpeg"
-voice_check:
-  em_dash: 13
-  unobserved: 254
-emin_check_pct: null
-voice_rewrite: "framing-only"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/einstein-the-immigration-and-naturalization-service-of-the-united-states-d34dd1029866"
 tldr:
   - "Transcript of the NBC radio program I'm an American, June 22, 1940, with Albert Einstein and Marshall Dimock."

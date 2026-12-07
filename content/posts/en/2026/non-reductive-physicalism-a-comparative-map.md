@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/non-reductive-physicalism-a-comparative-map/cover.webp"
-voice_check:
-  em_dash: 1
-  unobserved: 308
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/2026-02-21-001500-non-reductive-physicalism-a-comparative-map/"
 tldr:
   - "Non-reductive physicalism says everything is physical, but not everything reduces to lower level physics."

@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: true
 cover: "../../../media/cefi-vs-defi-why-the-future-is-hybrid/cover.webp"
-voice_check:
-  em_dash: 4
-  unobserved: 65
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/cefi-vs-defi-why-the-future-is-hybrid/"
 tldr:
   - "A summary of a post by someone on the infrastructure side at BSDEX on how CeFi and DeFi come together."

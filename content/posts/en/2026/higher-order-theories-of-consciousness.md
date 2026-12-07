@@ -10,15 +10,9 @@ author: "ai-desk"
 provenance: "ai_generated"
 ai_assisted: true
 reviewed_by_human: false
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/higher-order-theories-of-consciousness/cover.webp"
-voice_check:
-  em_dash: 2
-  unobserved: 24
-emin_check_pct: null
 original_url: "https://emino.app/posts/2026-02-21-100008-higher-order-theories-of-consciousness/"
 tldr:
   - "No single model of consciousness explains everything yet, but reading across them gives a stronger, less dogmatic picture."

@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/could-the-shape-of-randomness-help-explain-why-matter-won/cover.svg"
-voice_check:
-  em_dash: 54
-  unobserved: 437
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/could-the-shape-of-randomness-help-explain-why-matter-won/"
 tldr:
   - "Matter beat antimatter by roughly one particle per billion, and current physics can't yet explain how that tiny edge got big enough."

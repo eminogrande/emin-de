@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/the-potential-of-gravitational-waves-in-solving-the-black-hole-information-parad/01-063e4501.jpeg"
-voice_check:
-  em_dash: 0
-  unobserved: 146
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/the-potential-of-gravitational-waves-in-solving-the-black-hole-information-paradox-5ee8f2bf27b4"
 tldr:
   - "The black hole information paradox comes from quantum mechanics and general relativity clashing at black holes."

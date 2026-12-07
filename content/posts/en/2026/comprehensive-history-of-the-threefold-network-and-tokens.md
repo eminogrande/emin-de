@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/comprehensive-history-of-the-threefold-network-and-tokens/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 80
-emin_check_pct: 34
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/comprehensive-history-of-the-threefold-network-and-tokens/"
 tldr:
   - "ThreeFold is a decentralized P2P internet infrastructure, a grid of computing, storage and network owned by the community."

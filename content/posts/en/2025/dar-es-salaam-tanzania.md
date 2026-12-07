@@ -10,15 +10,9 @@ author: "ai-desk"
 provenance: "ai_generated"
 ai_assisted: true
 reviewed_by_human: false
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 source: "medium"
 third_party_summary: false
 cover: "../../../media/dar-es-salaam-tanzania/01-221ca737.jpeg"
-voice_check:
-  em_dash: 8
-  unobserved: 142
-emin_check_pct: null
 original_url: "https://medium.com/@em/dar-es-salaam-tanzania-59d7f1fe5d6b"
 tldr:
   - "Dar es Salaam grew from about 84,000 people in 1950 to about 8 million in 2024, roughly 5% a year."

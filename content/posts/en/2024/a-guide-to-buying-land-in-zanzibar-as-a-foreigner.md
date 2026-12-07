@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/a-guide-to-buying-land-in-zanzibar-as-a-foreigner/01-d4c7cdfd.png"
-voice_check:
-  em_dash: 0
-  unobserved: 228
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/a-guide-to-buying-land-in-zanzibar-as-a-foreigner-b43a096e1fc7"
 tldr:
   - "All land in Zanzibar is public land, and a foreigner can't get a Right of Occupancy straight from the government."

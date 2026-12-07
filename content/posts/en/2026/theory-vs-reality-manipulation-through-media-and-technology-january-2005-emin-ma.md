@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/theory-vs-reality-manipulation-through-media-and-technology-january-2005-emin-ma/01-834264f3.png"
-voice_check:
-  em_dash: 6
-  unobserved: 289
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/theory-vs-reality-manipulation-through-media-and-technology-78b823a7de81"
 tldr:
   - "In 2005, at 17, I wrote \"Theory vs. Reality\", a school thesis on manipulation through media and technology."

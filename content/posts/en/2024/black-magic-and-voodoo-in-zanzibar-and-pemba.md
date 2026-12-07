@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/black-magic-and-voodoo-in-zanzibar-and-pemba/01-3ab9c6c9.png"
-voice_check:
-  em_dash: 0
-  unobserved: 122
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/black-magic-and-voodoo-in-zanzibar-and-pemba-b3f94a2d2ac3"
 tldr:
   - "Belief in spirits and traditional medicine is part of everyday culture on Zanzibar and Pemba."

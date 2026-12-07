@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/advantages-of-acquiring-an-investment-bank-license-in-labuan-malaysia-and-the-to/01-2636d55b.png"
-voice_check:
-  em_dash: 0
-  unobserved: 230
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/advantages-of-acquiring-an-investment-bank-license-in-labuan-malaysia-and-the-tokenization-of-real-f4017f812904"
 tldr:
   - "Labuan, a federal territory of Malaysia, combines clear rules from Labuan FSA with a 3% corporate tax and no withholding or capital gains tax."

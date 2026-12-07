@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/the-invisible-giants-21-developers-who-built-your-internet/cover.webp"
-voice_check:
-  em_dash: 3
-  unobserved: 255
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/the-invisible-giants-21-developers-who-built-your-internet/"
 tldr:
   - "The internet runs on open source code kept alive by a small group of mostly invisible volunteers."

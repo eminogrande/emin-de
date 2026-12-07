@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/black-holes-the-big-bang-and-the-sound-of-information/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 786
-emin_check_pct: 35
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/black-holes-the-big-bang-and-the-sound-of-information/"
 tldr:
   - "I asked an AI whether the Big Bang could be like π: you get closer forever but never reach a first point."

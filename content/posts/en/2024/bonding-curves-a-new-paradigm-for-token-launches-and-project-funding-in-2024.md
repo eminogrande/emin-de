@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/bonding-curves-a-new-paradigm-for-token-launches-and-project-funding-in-2024/01-7dfb4ca4.png"
-voice_check:
-  em_dash: 0
-  unobserved: 81
-emin_check_pct: 63
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/bonding-curves-a-new-paradigm-for-token-launches-and-project-funding-in-2024-6ed2e62a9acc"
 tldr:
   - "A bonding curve is an always-on smart contract market maker, and the token price rises as people buy."

@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/continuous-clearing-auctions-cca-simple-technical-walkthrough/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 162
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/continuous-clearing-auctions-cca-simple-technical-walkthroug/"
 tldr:
   - "Continuous Clearing Auctions split a token sale into many blocks, and each block clears at one uniform price."

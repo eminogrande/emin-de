@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/comprehensive-transaction-analysis-34ycrebo-jtvm/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 53
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/comprehensive-transaction-analysis-34ycrebo-jtvm/"
 tldr:
   - "A breakdown of one NEAR mainnet transaction from v4v.near to the Paras marketplace contract."

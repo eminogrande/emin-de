@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/how-to-start-your-own-near-solver-chart-technical-bits-env-keys-services-deploym/cover.webp"
-voice_check:
-  em_dash: 12
-  unobserved: 336
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/how-to-start-your-own-near-solver-chart-technical-bits-env-k/"
 tldr:
   - "A Near Intents solver watches intents, prices a two-token AMM pool with a margin and executes profitable swaps from its own NEAR account."

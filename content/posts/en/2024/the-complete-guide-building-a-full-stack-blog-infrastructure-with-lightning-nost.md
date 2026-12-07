@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/the-complete-guide-building-a-full-stack-blog-infrastructure-with-lightning-nost/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 151
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/complete-blog-infrastructure-guide/"
 tldr:
   - "A self-hosted blog on a Hetzner VPS with Hugo, Nginx and Let's Encrypt, deployed by GitHub Actions."

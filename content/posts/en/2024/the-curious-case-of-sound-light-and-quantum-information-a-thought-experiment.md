@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/the-curious-case-of-sound-light-and-quantum-information-a-thought-experiment/01-66355f94.png"
-voice_check:
-  em_dash: 2
-  unobserved: 99
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/the-curious-case-of-sound-light-and-quantum-information-a-thought-experiment-51ac057a00fb"
 tldr:
   - "Light carries quantum information and sound can change light, so could sound carry quantum information too?"

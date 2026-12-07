@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/proud-magazine-berlin-issue-1-summarized-and-interpreted-by-claude-sonnet-and-wr/01-89b5e8de.png"
-voice_check:
-  em_dash: 0
-  unobserved: 162
-emin_check_pct: 22
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/proud-magazine-berlin-issue-1-summarized-and-interpreted-by-claude-sonnet-and-written-into-a-blog-f27d955cbe3a"
 tldr:
   - "I ran the first issue of proud magazine Berlin through a gumloop.com flow."

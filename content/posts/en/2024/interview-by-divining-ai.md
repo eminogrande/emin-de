@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/interview-by-divining-ai/01-49438aa8.jpeg"
-voice_check:
-  em_dash: 0
-  unobserved: 181
-emin_check_pct: 21
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/interview-by-divining-ai-ea4a7fcdb612"
 tldr:
   - "I talked with Divining AI about existence, consciousness and blops of being."

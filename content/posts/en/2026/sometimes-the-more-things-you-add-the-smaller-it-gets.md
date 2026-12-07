@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "medium"
 third_party_summary: true
-voice_check:
-  em_dash: 0
-  unobserved: 90
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/https-www-youtube-com-watch-v-wyi4emyr89i-60bc743fc883"
 tldr:
   - "21 quotes from a talk about making things, each with what it means when you build a product."

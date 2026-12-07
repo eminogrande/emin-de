@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: true
 cover: "../../../media/the-trump-doctrine-and-the-fall-of-maduro-a-new-era-of-gunboat-diplomacy/cover.webp"
-voice_check:
-  em_dash: 2
-  unobserved: 163
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/the-trump-doctrine-and-the-fall-of-maduro-a-new-era-of-gunbo/"
 tldr:
   - "A summary of PLO Lumumba's analysis of Nicolás Maduro's removal from Caracas on January 3, 2026."

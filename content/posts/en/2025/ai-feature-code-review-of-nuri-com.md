@@ -10,15 +10,9 @@ author: "ai-desk"
 provenance: "ai_generated"
 ai_assisted: true
 reviewed_by_human: false
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/ai-feature-code-review-of-nuri-com/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 16
-emin_check_pct: null
 original_url: "https://emino.app/posts/ai-feature-code-review-of-nuri-com/"
 tldr:
   - "An AI went through the Nuri Expo code and listed every feature a user can see."

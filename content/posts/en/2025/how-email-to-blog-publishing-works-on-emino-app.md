@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/how-email-to-blog-publishing-works-on-emino-app/cover.webp"
-voice_check:
-  em_dash: 1
-  unobserved: 96
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/how-email-to-blog-publishing-works-on-emino-app/"
 tldr:
   - "Mail to post@emino.app lands in Postfix, sits in a Maildir and gets read by an importer."

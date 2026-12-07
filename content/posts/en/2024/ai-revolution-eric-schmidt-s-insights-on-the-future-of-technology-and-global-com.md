@@ -10,15 +10,9 @@ author: "ai-desk"
 provenance: "ai_generated"
 ai_assisted: true
 reviewed_by_human: false
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 source: "medium"
 third_party_summary: true
 cover: "../../../media/ai-revolution-eric-schmidt-s-insights-on-the-future-of-technology-and-global-com/01-bcc7e2ab.png"
-voice_check:
-  em_dash: 0
-  unobserved: 221
-emin_check_pct: null
 original_url: "https://medium.com/@em/ai-revolution-eric-schmidts-insights-on-the-future-of-technology-and-global-competition-2b0d434ed5f9"
 tldr:
   - "Eric Schmidt expects very large context windows, AI agents and text to action in the next 1 to 2 years."

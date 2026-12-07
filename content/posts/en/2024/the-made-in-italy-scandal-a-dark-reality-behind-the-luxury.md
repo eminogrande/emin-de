@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/the-made-in-italy-scandal-a-dark-reality-behind-the-luxury/01-8b08f7ca.jpeg"
-voice_check:
-  em_dash: 1
-  unobserved: 156
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/the-made-in-italy-scandal-a-dark-reality-behind-the-luxury-405166bdfbd7"
 tldr:
   - "Milan prosecutors investigated suppliers of Armani and Dior over exploited workers in Chinese-run workshops."

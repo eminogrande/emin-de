@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/2020-let-s-go-investing-diary-during-corona-and-my-first-time-investing/01-7b2a953f.webp"
-voice_check:
-  em_dash: 21
-  unobserved: 365
-emin_check_pct: null
-voice_rewrite: "none"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/2020-lets-go-investing-diary-during-corona-and-my-first-time-investing-b0b3d2056322"
 tldr:
   - "This is my diary from March and April 2020, the first time I invested in stocks, in the middle of the Corona crash."

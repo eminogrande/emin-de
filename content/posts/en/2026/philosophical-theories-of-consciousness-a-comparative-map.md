@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/philosophical-theories-of-consciousness-a-comparative-map/cover.webp"
-voice_check:
-  em_dash: 2
-  unobserved: 347
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/2026-02-21-003500-philosophical-theories-of-consciousness-a-comparative-map/"
 tldr:
   - "A map of the main theories of consciousness, not a pick of a winner."

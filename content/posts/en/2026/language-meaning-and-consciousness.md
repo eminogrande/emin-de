@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/language-meaning-and-consciousness/cover.webp"
-voice_check:
-  em_dash: 2
-  unobserved: 24
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/2026-02-21-100009-language-meaning-and-consciousness/"
 tldr:
   - "A plain guide to how Chomsky, Searle, Jaynes and others explain consciousness through language and meaning."

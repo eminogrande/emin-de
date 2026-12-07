@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 15
-  unobserved: 181
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/vom-mt-gox-crash-zum-self-custody-revival-warum-ich-die-bank-nuri-mit-bitcoin-gekauft-habe-7a0854976140"
 tldr:
   - "Ich kam 2012 zu Bitcoin und habe bei Mt. Gox und beim DAO-Hack Geld verloren."

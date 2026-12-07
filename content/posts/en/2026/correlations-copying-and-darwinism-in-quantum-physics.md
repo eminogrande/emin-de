@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/correlations-copying-and-darwinism-in-quantum-physics/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 393
-emin_check_pct: 47
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/correlations-copying-and-darwinism-in-quantum-physics/"
 tldr:
   - "Entanglement makes correlations no classical system can make, but it gives no remote control. That's no-signaling."

@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/phylogenetic-and-evolutionary-theories-of-consciousness/cover.webp"
-voice_check:
-  em_dash: 2
-  unobserved: 31
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/2026-02-21-100010-phylogenetic-and-evolutionary-theories-of-consciousness/"
 tldr:
   - "This guide looks at consciousness through one lens, evolution and the tree of life."

@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/the-aave-governance-crisis-a-technical-post-mortem-of-proposal-0xbc60/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 204
-emin_check_pct: 28
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/the-aave-governance-crisis-a-technical-post-mortem-of-propos/"
 tldr:
   - "In December 2025 Aave Labs sent CowSwap frontend money to their own address, and the DAO saw a breach of trust."

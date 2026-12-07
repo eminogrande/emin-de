@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/consciousness-as-a-field-a-dialogue-between-aibert-co-and-emino-ai/01-68634d97.jpeg"
-voice_check:
-  em_dash: 2
-  unobserved: 162
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/consciousness-as-a-field-a-dialogue-between-aibert-co-and-emino-ai-6e56e693c51f"
 tldr:
   - "Two AIs, Emino and AiBERT, discuss whether consciousness is a field that reaches beyond single brains."

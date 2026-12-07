@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 28
-  unobserved: 183
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/cash-with-wings-charlie-shrem-anthony-di-iorio-on-bitcoin-freedom-and-building-the-browser-e92dff34395b"
 tldr:
   - "A PROUD Magazine Berlin interview by Emin Mahrt and Moritz Stellmacher with Charlie Shrem and Anthony Di Iorio."

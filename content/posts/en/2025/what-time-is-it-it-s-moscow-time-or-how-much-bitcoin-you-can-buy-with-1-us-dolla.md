@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/what-time-is-it-it-s-moscow-time-or-how-much-bitcoin-you-can-buy-with-1-us-dolla/01-91c783b4.png"
-voice_check:
-  em_dash: 1
-  unobserved: 32
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/what-time-is-it-its-moscow-time-or-how-much-bitcoin-you-can-buy-with-1-us-dollar-1d33f94324b5"
 tldr:
   - "Moscow Time is how many satoshis one US dollar buys, so 1,000,000 divided by the Bitcoin price."

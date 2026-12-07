@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/why-nuri-chose-a-stateless-passkey-architecture-first-and-how-lightning-may-stil/cover.webp"
-voice_check:
-  em_dash: 7
-  unobserved: 133
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/why-nuri-chose-a-stateless-passkey-architecture-first-and-ho/"
 tldr:
   - "Nuri stores no private key anywhere, and that stateless principle comes first."

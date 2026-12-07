@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 0
-  unobserved: 146
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/how-to-fine-tune-ai-models-for-enhanced-financial-insights-c33ad5aadf6b"
 tldr:
   - "Fine-tuning takes a pretrained model and trains it further on your own financial data."

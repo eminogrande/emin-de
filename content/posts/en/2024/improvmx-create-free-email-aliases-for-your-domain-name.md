@@ -10,15 +10,9 @@ author: "emin"
 provenance: "human"
 ai_assisted: false
 reviewed_by_human: false
-voice_rewrite: "none"
-review_status: "draft-emin-voice"
 source: "medium"
 third_party_summary: false
 cover: "../../../media/improvmx-create-free-email-aliases-for-your-domain-name/01-df42de39.png"
-voice_check:
-  em_dash: 0
-  unobserved: 16
-emin_check_pct: null
 original_url: "https://medium.com/@em/improvmx-create-free-email-aliases-for-your-domain-name-2896da5ed89b"
 tldr:
   - "ImprovMX forwards email from your own domain to Gmail for free."

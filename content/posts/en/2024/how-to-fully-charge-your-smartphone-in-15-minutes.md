@@ -10,15 +10,9 @@ author: "ai-desk"
 provenance: "ai_generated"
 ai_assisted: true
 reviewed_by_human: false
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 source: "medium"
 third_party_summary: false
 cover: "../../../media/how-to-fully-charge-your-smartphone-in-15-minutes/01-3f4a5484.jpeg"
-voice_check:
-  em_dash: 11
-  unobserved: 71
-emin_check_pct: null
 original_url: "https://medium.com/@em/how-to-fully-charge-your-smartphone-in-15-minutes-5cb5c8eb4f94"
 tldr:
   - "Fast charging needs three things that match: a high wattage charger, a Type-C cable rated for it and a phone that supports it."

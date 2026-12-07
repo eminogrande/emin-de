@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/updated-guide-to-buying-land-in-zanzibar-as-a-foreigner-in-2024/01-517afba2.png"
-voice_check:
-  em_dash: 0
-  unobserved: 236
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/updated-guide-to-buying-land-in-zanzibar-as-a-foreigner-in-2024-6bbea8b34f23"
 tldr:
   - "Foreigners can buy land in Zanzibar through a local company or directly, and each way has trade-offs."

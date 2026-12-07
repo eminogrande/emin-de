@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/creating-a-launchpad-for-ideas-with-bonded-curves/01-1b142546.jpeg"
-voice_check:
-  em_dash: 1
-  unobserved: 81
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/creating-a-launchpad-for-ideas-with-bonded-curves-cefa09a039ee"
 tldr:
   - "A bonding curve sets the token price by a formula, so it goes up when people buy and down when they sell."

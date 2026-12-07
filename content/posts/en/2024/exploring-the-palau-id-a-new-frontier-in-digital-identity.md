@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/exploring-the-palau-id-a-new-frontier-in-digital-identity/01-b9208813.png"
-voice_check:
-  em_dash: 2
-  unobserved: 158
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/exploring-the-palau-id-a-new-frontier-in-digital-identity-c38581451fa8"
 tldr:
   - "The Palau ID is a government-issued digital residency ID that people from 138 countries can get without living in Palau."

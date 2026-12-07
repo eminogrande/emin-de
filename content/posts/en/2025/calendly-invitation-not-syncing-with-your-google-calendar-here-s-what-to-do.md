@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/calendly-invitation-not-syncing-with-your-google-calendar-here-s-what-to-do/01-d0975700.png"
-voice_check:
-  em_dash: 0
-  unobserved: 59
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/calendly-invitation-not-syncing-with-your-google-calendar-heres-what-to-do-2ffce8920233"
 tldr:
   - "Calendly invites often miss Google Calendar because of an anti-spam setting."

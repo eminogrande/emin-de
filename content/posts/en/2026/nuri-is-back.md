@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/nuri-is-back/01-097732b6.png"
-voice_check:
-  em_dash: 0
-  unobserved: 91
-emin_check_pct: 60
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/nuri-is-back-5e0cc3a506ca"
 tldr:
   - "Bitwala grew to 500,000 users in 32 European countries, rebranded to Nuri in 2021 and filed for insolvency in August 2022 after the Celsius collapse."

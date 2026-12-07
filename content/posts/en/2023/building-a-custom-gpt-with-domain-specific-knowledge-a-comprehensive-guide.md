@@ -10,15 +10,9 @@ author: "ai-desk"
 provenance: "ai_generated"
 ai_assisted: true
 reviewed_by_human: false
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 source: "medium"
 third_party_summary: true
 cover: "../../../media/building-a-custom-gpt-with-domain-specific-knowledge-a-comprehensive-guide/01-3da78167.png"
-voice_check:
-  em_dash: 2
-  unobserved: 140
-emin_check_pct: null
 original_url: "https://medium.com/@em/building-a-custom-gpt-with-domain-specific-knowledge-a-comprehensive-guide-1360994f1053"
 tldr:
   - "A summary of a video on turning GPT-4 into a Zanzibar Insider GPT for local tourism questions."

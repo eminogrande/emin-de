@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/investigating-electromagnetic-contributions-to-black-hole-dynamics-a-multi-signa/01-8c8165a4.png"
-voice_check:
-  em_dash: 0
-  unobserved: 247
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/investigating-electromagnetic-contributions-to-black-hole-dynamics-a-multi-signal-approach-cb2b4190abba"
 tldr:
   - "Gravitational waves from black hole mergers fit general relativity, but they may not tell the whole story."

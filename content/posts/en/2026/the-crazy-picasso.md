@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: true
 cover: "../../../media/the-crazy-picasso/cover.webp"
-voice_check:
-  em_dash: 2
-  unobserved: 150
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/the-crazy-picasso/"
 tldr:
   - "A summary of a video on Paul Johnson's essay about Pablo Picasso."

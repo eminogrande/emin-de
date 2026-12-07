@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/information-theories-of-consciousness-and-their-critics/cover.webp"
-voice_check:
-  em_dash: 2
-  unobserved: 195
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/2026-02-21-012000-information-theories-of-consciousness-and-their-critics/"
 tldr:
   - "Integrated Information Theory says consciousness is intrinsic causal power, built as one whole."

@@ -9,16 +9,10 @@ format: "essay"
 author: "emin"
 provenance: "mixed"
 ai_assisted: true
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/a-stateless-passkey-signer-for-bitcoin/cover.webp"
-voice_check:
-  em_dash: 6
-  unobserved: 311
-emin_check_pct: null
 original_url: "https://emino.app/posts/a-stateless-passkey-signer-for-bitcoin/"
 tldr:
   - "I'm building a Bitcoin wallet where the private key is never stored, only derived from a passkey PRF when needed."

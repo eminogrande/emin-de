@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/adam-collins-omni-a-m/01-8b511925.png"
-voice_check:
-  em_dash: 21
-  unobserved: 207
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/adam-collins-omni-a-m-a09a7393b8fb"
 tldr:
   - "An AI comparison puts Adam Collins of Omni A.M. in his own niche of electronic music."

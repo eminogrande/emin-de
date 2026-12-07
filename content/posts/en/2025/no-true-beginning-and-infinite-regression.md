@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/no-true-beginning-and-infinite-regression/cover.webp"
-voice_check:
-  em_dash: 13
-  unobserved: 240
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/no-true-beginning-and-infinite-regression/"
 tldr:
   - "I asked whether the universe could have no true beginning, with a black hole core that keeps feeding the expansion."

@@ -9,16 +9,10 @@ format: "guide"
 author: "ai-desk"
 provenance: "ai_generated"
 ai_assisted: true
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 reviewed_by_human: false
 source: "emino.app"
 third_party_summary: true
 cover: "../../../media/microgpt-py-karpathy-the-code-in-plain-english-line-by-line/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 234
-emin_check_pct: null
 original_url: "https://emino.app/posts/microgpt-karpathy-line-by-line/"
 tldr:
   - "Andrej Karpathy's microgpt.py trains and runs a tiny GPT in plain Python, with no NumPy."

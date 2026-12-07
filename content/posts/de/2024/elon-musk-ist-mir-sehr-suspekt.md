@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/elon-musk-ist-mir-sehr-suspekt/01-587289e7.png"
-voice_check:
-  em_dash: 0
-  unobserved: 166
-emin_check_pct: 1
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/elon-musk-ist-mir-sehr-suspekt-19dd8b5be44c"
 tldr:
   - "Meine Mama findet Elon Musk sehr suspekt, und dieser Text erklärt warum, mit Hilfe von Perplexity."

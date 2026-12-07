@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/what-we-built-nostr-dm-in-nuri/cover.webp"
-voice_check:
-  em_dash: 2
-  unobserved: 101
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/what-we-built-nostr-dm-in-nuri/"
 tldr:
   - "We built an encrypted 1:1 chat into Nuri that runs over public Nostr relays."
