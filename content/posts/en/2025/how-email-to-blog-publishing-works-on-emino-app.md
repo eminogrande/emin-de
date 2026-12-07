@@ -24,7 +24,7 @@ basically:
   setting-it-up: "Eight steps from DNS records to Nginx, with every command you need to rebuild it."
   monitoring-and-fixing-it: "Watch cert expiry and the logs, and send yourself a test mail every now and then."
 ---
-This is the whole technical path from an email to post@emino.app to a published post on my blog. It covers DNS and TLS, SMTP and IMAP, the filtering and validation, and what the importer does inside. The flowchart at the end now also shows the sender checks and the parsing.
+This is the whole technical path from an email to post@emino.app to a published post on my blog. It covers DNS and TLS, SMTP and IMAP, the filtering and validation, and what the importer does inside.
 
 ## The short version
 

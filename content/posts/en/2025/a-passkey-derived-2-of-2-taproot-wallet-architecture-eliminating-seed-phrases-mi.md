@@ -85,6 +85,4 @@ So the architecture deals with the five main attack vectors in software wallets,
 
 It's a practical path to secure Bitcoin self-custody across platforms, without seed phrases, without extensions and without having to trust the client software stack.
 
-If needed, this can grow into a formal specification, a security analysis or a guide for developers who want to implement it.
-
 ![IMG_6836](../../../media/a-passkey-derived-2-of-2-taproot-wallet-architecture-eliminating-seed-phrases-mi/IMG_6836.jpeg)
