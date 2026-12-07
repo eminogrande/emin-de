@@ -37,7 +37,7 @@ Nuri.com (www.nuri.fund if you want to invest) is the first Hardware Wallet in C
 
 ## How to Protect Your Bitcoin (and Everything Else) from Hackers
 
-We’ve come a long way since the early days of Bitcoin. Back then, protecting your crypto meant writing down a seed phrase on paper and hoping it wouldn’t get lost. Today, we have more advanced tools, but with progress comes complexity, and new risks.
+We’ve come a long way since the early days of Bitcoin. Back then, protecting your crypto meant writing down a seed phrase on paper and hoping it wouldn’t get lost. Today, we have more advanced tools, but with progress come complexity and new risks.
 
 From stolen passwords to phishing attacks, the threats are evolving, and so must our approach to security. This is why I’ve spent the last years developing **NURI**, a biometric smart-card designed to simplify and secure your digital life.
 
