@@ -6,8 +6,8 @@ updated: "2024-08-02T16:03:49.007Z"
 lang: "en"
 category: "culture"
 format: "summary"
-author: "emin"
-provenance: "mixed"
+author: "ai-desk"
+provenance: "ai_generated"
 ai_assisted: true
 reviewed_by_human: false
 source: "medium"

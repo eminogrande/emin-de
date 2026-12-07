@@ -24,7 +24,7 @@ basically:
   checking-and-updating: "Measure the results, fix what misses, and keep the model learning as markets change."
   why-it-matters-now: "Finance runs on data. Companies that fine-tune their models now stay ahead."
 ---
-I wrote this with the help of [wordware.ai](http://wordware.ai) and multiple models.
+With the help of [wordware.ai](http://wordware.ai) and multiple models.
 
 In finance, AI is now at the center of a lot of new things and makes a lot of financial services faster and cheaper. But if you want to get the most out of it, you have to fine-tune a pretrained model to your own financial tasks and your own data.
 
