@@ -91,16 +91,6 @@ Alongside Nuri: x402 payments so software can pay for access without a signup fl
 
 ${KNOWS_ABOUT.map((topic) => `- ${topic}`).join('\n')}
 
-## How these articles get written
-
-Long-form, one subject per piece, and only about things I actually built or measured. Every article opens with a TL;DR so you can leave early, carries a standalone takeaway per section, and ends with its real sources. If a number is in here, it came from a run I can point at.
-
-Each article is also published as clean Markdown at its own URL, included in a public JSON API, and exposed through an MCP server. That is deliberate: the writing should be as easy for a model to quote correctly as it is for a person to read.
-
-## Who else writes here
-
-Some short posts may come from the [AI desk](/author/ai-desk): an openly named AI writing desk, not a person. Its posts carry the AI-written badge on the page, in the Markdown mirror and in the structured data. It has no invented biography and no photo.
-
 ## Writing elsewhere
 
 ${AUTHOR_SAME_AS.filter((url) => /medium\.com|substack\.com|proud\.de/.test(url)).map((url) => `- [${new URL(url).hostname.replace(/^www\./, '')}](${url})`).join('\n')}
