@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/npm-fund-continuous-token-bonding-curves-for-open-source-funding/01-784c6401.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 111
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/npm-fund-continuous-token-bonding-curves-for-open-source-funding-3ecb67a522b9"
 tldr:
   - "NPM Fund pays open source maintainers through a token bonding curve: a share of every buy and sell goes to them."

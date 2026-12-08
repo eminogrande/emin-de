@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/eliminative-illusionism-a-friendly-guide/cover.webp"
-voice_check:
-  em_dash: 2
-  unobserved: 203
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/2026-02-21-100000-eliminative-illusionism-a-friendly-guide/"
 tldr:
   - "Eliminative illusionism says our ideas about raw inner feel may be wrong, not that nothing is happening."

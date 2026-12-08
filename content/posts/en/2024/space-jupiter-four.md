@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/space-jupiter-four/01-c5688754.png"
-voice_check:
-  em_dash: 1
-  unobserved: 61
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/space-jupiter-four-6713bfa3a097"
 tldr:
   - "Space Four Jupiter V8 is the first track I ever produced, and here is how an AI describes it."

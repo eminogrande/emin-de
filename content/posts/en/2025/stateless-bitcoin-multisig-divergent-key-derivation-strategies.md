@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/stateless-bitcoin-multisig-divergent-key-derivation-strategies/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 128
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/stateless-bitcoin-multisig-divergent-key-derivation-strategi/"
 tldr:
   - "Passkey MuSig2 Bitcoin wallets can derive the server co-signer key in two ways: pure PRF or a server secret plus client identity."

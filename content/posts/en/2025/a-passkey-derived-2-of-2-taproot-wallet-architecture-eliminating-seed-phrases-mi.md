@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/a-passkey-derived-2-of-2-taproot-wallet-architecture-eliminating-seed-phrases-mi/cover.webp"
-voice_check:
-  em_dash: 1
-  unobserved: 180
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/a-passkey-derived-2-of-2-taproot-wallet-architecture-elimina/"
 tldr:
   - "Two passkeys on two domains form a 2-of-2 MuSig Taproot key, so every spend needs both signatures."
@@ -90,7 +84,5 @@ Put together you get a wallet with no seed phrases, so no secrets the user types
 So the architecture deals with the five main attack vectors in software wallets, which are seed phrase exposure, supply chain compromise, UI manipulation for blind signing, the ways a single key can fail, and key theft on the server side. It spreads the signing authority across two independent domains, each one with its own passkey and PRF output, and it needs both signatures for every spend. That raises the security margin a lot, and it still runs in normal browsers and mobile apps.
 
 It's a practical path to secure Bitcoin self-custody across platforms, without seed phrases, without extensions and without having to trust the client software stack.
-
-If needed, this can grow into a formal specification, a security analysis or a guide for developers who want to implement it.
 
 ![IMG_6836](../../../media/a-passkey-derived-2-of-2-taproot-wallet-architecture-eliminating-seed-phrases-mi/IMG_6836.jpeg)

@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 23
-  unobserved: 1564
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/theory-versus-reality-the-manipulation-of-the-masses-through-media-and-technology-e870c6e29d48"
 tldr:
   - "My 2005 school thesis argues that no political power holds without manipulating the masses through media."

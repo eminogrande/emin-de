@@ -62,7 +62,8 @@ export function postSchema(post) {
 	};
 	if (author.type === 'ai_editorial') {
 		blog.editor = { '@id': absoluteUrl('/#person') };
-		blog.creativeWorkStatus = post.reviewedByHuman ? author.label.en : `${author.label.en}: not yet reviewed`;
+		// The desk label, never a review flag: reviewed_by_human is internal.
+		blog.creativeWorkStatus = author.label.en;
 		blog.disambiguatingDescription = authorLabel(post);
 	}
 	// emin.de is the original; the first-published copy is the same work.
@@ -200,7 +201,8 @@ export function jsonFeed(lang) {
 				tags: [post.category, post.format, ...post.tags],
 				authors: [{ name: displayAuthor(post) }],
 				image: absoluteUrl(ogImagePath(post)),
-				_provenance: { provenance: post.provenance, ai_assisted: post.aiAssisted, reviewed_by_human: post.reviewedByHuman, author_type: post.authorType },
+				// reviewed_by_human is an internal workflow flag and is never published.
+				_provenance: { provenance: post.provenance, ai_assisted: post.aiAssisted, author_type: post.authorType },
 			})),
 		},
 		null,
@@ -254,7 +256,7 @@ export function llmsTxt() {
 ## What this site is for
 
 - ${link('Read any post as Markdown', '/posts')}: append /index.md to a post URL or send Accept: text/markdown.
-- ${link('List every post as JSON', '/api/articles')}: slug, title, language, category, format, author, provenance. No credentials.
+- ${link('List every post as JSON', '/api/articles')}: slug, title, language, category, format, author, author type. No credentials.
 - ${link('Connect an MCP client', '/mcp')}: Streamable HTTP, read-only, no credentials.
 - ${link('Subscribe', '/rss.xml')}: RSS, plus ${link('Atom', '/atom.xml')} and ${link('JSON Feed', '/feed.json')}.
 - ${link('Source of every post', config.repo)}: each post is a Markdown file in a public GitHub repository.
@@ -263,7 +265,7 @@ Limitations: no user accounts, no write operations, no search endpoint beyond th
 
 ## Authorship and AI disclosure
 
-Every post states its provenance (transcript, written, ai_generated), whether AI assisted, and whether a human reviewed it. These fields appear on the page, in the Markdown mirror, in JSON-LD and in the JSON API.
+Every post says in plain words who wrote it and whether AI helped. A post from the AI desk says so. The same note is in the Markdown mirror and on the page.
 ${ai.map(([id, a]) => `- ${link(a.name, `/author/${id}`)}: ${label(a.label, DEFAULT_LANG)}. ${label(a.description, DEFAULT_LANG)}`).join('\n')}
 
 ${sections.join('\n')}

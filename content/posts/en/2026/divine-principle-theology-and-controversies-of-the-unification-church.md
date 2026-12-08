@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: true
 cover: "../../../media/divine-principle-theology-and-controversies-of-the-unification-church/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 18
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/divine-principle-theology-and-controversies-of-the-unificati/"
 tldr:
   - "A summary of third-party sources on Shinzo Abe's life and political legacy and on the history of the Unification Church."

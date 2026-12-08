@@ -32,7 +32,7 @@ Nuri.com (www.nuri.fund, wenn du investieren möchtest) ist das erste Hardware-W
 
 ## Wie du deine Bitcoin (und alles andere) vor Hackern schützt
 
-Wir haben einen langen Weg hinter uns seit den frühen Tagen von Bitcoin. Damals hieß es, deine Kryptowährungen zu schützen, eine Seed-Phrase auf Papier zu schreiben und zu hoffen, dass sie nicht verloren geht. Heute haben wir fortschrittlichere Tools, aber mit dem Fortschritt kommt Komplexität – und neue Risiken.
+Wir haben einen langen Weg hinter uns seit den frühen Tagen von Bitcoin. Damals hieß es, deine Kryptowährungen zu schützen, eine Seed-Phrase auf Papier zu schreiben und zu hoffen, dass sie nicht verloren geht. Heute haben wir fortschrittlichere Tools, aber mit dem Fortschritt kommt Komplexität und neue Risiken.
 
 Von gestohlenen Passwörtern bis hin zu Phishing-Angriffen entwickeln sich die Bedrohungen weiter, und unsere Herangehensweise an Sicherheit muss das auch. Deshalb habe ich die letzten Jahre damit verbracht, **NURI** zu entwickeln, eine biometrische Smart-Card, die dein digitales Leben vereinfachen und sichern soll.
 
@@ -72,7 +72,7 @@ NURI nutzt modernste **Multi-Party Computation (MPC)**-Technologie. Ohne zu tech
 
 - **Keine Seed-Phrasen:** Deine Private Keys werden sicher an mehreren Orten gespeichert, sodass es keinen Single Point of Failure gibt.
 - **Biometrischer Schutz:** Nur dein Fingerabdruck kann die Karte entsperren, was es für andere nahezu unmöglich macht, auf deine Gelder zuzugreifen.
-- **Passwortfreier Zugriff:** Melde dich bei deinen Konten und Geräten mit FIDO-Passkey-Authentifizierung an – keine Passwörter erforderlich.
+- **Passwortfreier Zugriff:** Melde dich bei deinen Konten und Geräten mit FIDO-Passkey-Authentifizierung an: keine Passwörter erforderlich.
 
 Und weil es auch eine VISA-Debitkarte ist, kannst du deine Kryptowährungen so einfach ausgeben wie eine normale Karte im Supermarkt zu ziehen.
 
@@ -92,7 +92,7 @@ Es geht nicht nur um Sicherheit; es geht darum, Krypto und das digitale Leben f�
 
 ## Ein Name mit Bedeutung
 
-Der Name NURI hat eine persönliche Bedeutung für mich – es ist der Name meines Vaters. Ihn für diese Karte zu verwenden, fühlte sich richtig an, denn wie mein Vater steht diese Karte für Stärke, Zuverlässigkeit und Vertrauen. Meine Mission ist es, sicherzustellen, dass jeder, der Bitcoin oder andere Kryptowährungen kauft, die Werkzeuge hat, um seine Gelder sicher und leicht zugänglich zu halten.
+Der Name NURI hat eine persönliche Bedeutung für mich. Es ist der Name meines Vaters. Ihn für diese Karte zu verwenden, fühlte sich richtig an, denn wie mein Vater steht diese Karte für Stärke, Zuverlässigkeit und Vertrauen. Meine Mission ist es, sicherzustellen, dass jeder, der Bitcoin oder andere Kryptowährungen kauft, die Werkzeuge hat, um seine Gelder sicher und leicht zugänglich zu halten.
 
 ---
 
@@ -110,7 +110,7 @@ Ob du ein Krypto-Enthusiast bist oder gerade erst anfängst, NURI ist gebaut fü
 
 Die Akzeptanz von Kryptowährungen wächst rasant, aber auch die Risiken. Hacker werden schlauer, und traditionelle Wallets und Passwortsysteme reichen einfach nicht mehr aus.
 
-Mit NURI schützt du nicht nur dein Krypto – du schützt dein gesamtes digitales Leben. Und du tust es auf eine Weise, die einfach, sicher und bequem ist.
+Mit NURI schützt du nicht nur dein Krypto. Du schützt dein gesamtes digitales Leben. Und du tust es auf eine Weise, die einfach, sicher und bequem ist.
 
 ---
 
@@ -124,6 +124,6 @@ Wenn du dich jemals von der Komplexität von Krypto überwältigt gefühlt hast 
 
 ## Lass uns eine sicherere Zukunft bauen
 
-NURI ist mehr als ein Produkt – es ist ein Werkzeug zur Ermächtigung. Es geht darum, dir das Vertrauen zu geben, dich ohne Angst in der digitalen Welt zu bewegen.
+NURI ist mehr als ein Produkt. Es ist ein Werkzeug zur Ermächtigung. Es geht darum, dir das Vertrauen zu geben, dich ohne Angst in der digitalen Welt zu bewegen.
 
 Bitte kontaktiere mich, wenn du möchtest, unter +13103408213 via Signal oder antworte auf diese E-Mail / emin@nuri.com

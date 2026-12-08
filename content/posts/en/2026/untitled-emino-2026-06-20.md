@@ -14,12 +14,6 @@ source: "emino.app"
 third_party_summary: false
 original_title: "Untitled Post"
 cover: "../../../media/untitled-emino-2026-06-20/IMG_0899.jpeg"
-voice_check:
-  em_dash: 0
-  unobserved: 200
-emin_check_pct: 59
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/untitled-post/"
 tldr:
   - "The green focus dot can say sharp while the photo is soft, because the AF sensor and the image sensor see different light paths."

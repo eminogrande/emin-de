@@ -14,12 +14,6 @@ source: "medium"
 third_party_summary: false
 original_author: "Daniel Penk"
 cover: "../../../media/proud-magazine-berlin-ein-picasso-als-theaterstueck-in-berlin-mitte-by-daniel-pe/01-f46bdeae.png"
-voice_check:
-  em_dash: 1
-  unobserved: 184
-emin_check_pct: null
-voice_rewrite: "framing-only"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/proud-magazine-berlin-ein-picasso-als-theaterst%C3%BCck-in-berlin-mitte-by-daniel-penk-750997faeecc"
 tldr:
   - "Daniel Penk schreibt im proud magazine über Picassos Theaterstück in den Galerieetagen in Berlin Mitte."

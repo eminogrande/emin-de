@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/kampf-der-kraefte/01-1d8e9e37.png"
-voice_check:
-  em_dash: 4
-  unobserved: 980
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/kampf-der-kr%C3%A4fte-9b9b95e2d583"
 tldr:
   - "Eine KI meinte, wir Menschen machen es uns zu bequem und geben zu schnell auf. Ich frage mich, ob Leben wirklich leiden heißt."

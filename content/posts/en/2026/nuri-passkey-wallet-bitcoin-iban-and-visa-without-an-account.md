@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 11
-  unobserved: 51
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/passkey-wallet-bitcoin-iban-and-visa-without-an-account-5cd1c9a68a68"
 tldr:
   - "Nuri derives a self-custodial wallet from one passkey, with no account, no email, no password and no seed phrase."

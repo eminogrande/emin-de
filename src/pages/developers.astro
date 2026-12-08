@@ -1,4 +1,6 @@
 ---
+import Disclosure from '../components/Disclosure.astro';
+import { PAGE_SOURCES } from '../lib/disclosure.mjs';
 import Base from '../layouts/Base.astro';
 import { articles, articlePath } from '../content/articles.mjs';
 import { SITE_ORIGIN } from '../lib/site.mjs';
@@ -125,4 +127,5 @@ curl -s -i {SITE_ORIGIN}/api/v1/corpus</code></pre>
 	<p>
 		Authentication notes: <a href="/auth.md">auth.md</a>. Discovery map: <a href="/llms.txt">llms.txt</a>.
 	</p>
+	<Disclosure lang="en" file={PAGE_SOURCES['/developers']} />
 </Base>

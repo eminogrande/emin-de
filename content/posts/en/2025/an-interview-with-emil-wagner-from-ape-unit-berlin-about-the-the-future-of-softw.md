@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 25
-  unobserved: 157
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/an-interview-with-emil-wagner-from-ape-unit-berlin-about-the-the-future-of-software-planning-with-fa20225e8fa1"
 tldr:
   - "Software planning is moving from coordinating developers to orchestrating AI agents."

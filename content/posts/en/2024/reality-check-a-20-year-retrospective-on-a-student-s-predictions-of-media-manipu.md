@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/reality-check-a-20-year-retrospective-on-a-student-s-predictions-of-media-manipu/01-136e936c.png"
-voice_check:
-  em_dash: 0
-  unobserved: 255
-emin_check_pct: 56
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/reality-check-a-20-year-retrospective-on-a-students-predictions-of-media-manipulation-and-the-01b1d87ba934"
 tldr:
   - "In 2005 a student in Berlin wrote a thesis about the manipulation of the masses through media."

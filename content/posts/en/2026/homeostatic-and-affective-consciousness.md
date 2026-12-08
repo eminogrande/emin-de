@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/homeostatic-and-affective-consciousness/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 30
-emin_check_pct: 58
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/2026-02-21-100004-homeostatic-and-affective-consciousness/"
 tldr:
   - "A plain-words guide to the homeostatic and affective column of my consciousness map, from Predictive Processing, Seth and Damasio to Panksepp and Pepperell."

@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/building-an-ai-optimized-blog-with-hugo-a-complete-devops-journey/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 238
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/building-ai-optimized-blog-complete-guide/"
 tldr:
   - "One real session building emino.app, a Hugo blog on a Hetzner server that AI search can find and read."

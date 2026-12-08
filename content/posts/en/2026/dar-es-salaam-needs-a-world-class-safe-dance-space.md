@@ -14,12 +14,6 @@ source: "emino.app"
 third_party_summary: false
 original_title: "Untitled Post"
 cover: "../../../media/dar-es-salaam-needs-a-world-class-safe-dance-space/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 303
-emin_check_pct: 43
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/untitled-post/"
 tldr:
   - "Dar es Salaam Region grew from 4,364,541 people in 2012 to 5,383,728 in 2022, and the city is very young."

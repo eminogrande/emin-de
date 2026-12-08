@@ -8,6 +8,8 @@
 import config from '../../site.config.mjs';
 import { t, tr, label, categoryPath, authorPath, localeOf, postPath, join } from '../lib/paths.mjs';
 import { displayAuthor } from '../lib/content-build-shared.mjs';
+import { disclosureSentences } from '../lib/disclosure.mjs';
+import Disclosure from './Disclosure.astro';
 import { longDate, readTime, firstPublishedLine } from '../lib/magazine.mjs';
 import LiteYouTubeScript from './LiteYouTubeScript.astro';
 const { post, alternates = [] } = Astro.props;
@@ -34,6 +36,7 @@ const normQuote = (s) => String(s || '').replace(/^["'“”„]+|["'“”„]+
 const basicallyByQuote = new Map(Object.entries(post.basically || {}).map(([id, text]) => [normQuote(text), id]));
 const tldrItems = post.tldr.map((text) => ({ text, target: basicallyByQuote.get(normQuote(text)) || null }));
 const hasJumpTldr = tldrItems.some((item) => item.target);
+const disclosure = disclosureSentences(post);
 ---
 
 <article class="art" lang={post.lang}>
@@ -118,7 +121,8 @@ const hasJumpTldr = tldrItems.some((item) => item.target);
 				)}
 				{first && <p class="first-published">{first.prefix} <a href={post.originalUrl} rel="noopener">{first.site}</a>{first.suffix}</p>}
 				{post.thirdPartySummary && <p>{tr(L, 'Summary of third-party material; see the original for the source.')}</p>}
-				<p><a href={post.markdownPath}>{t(post.lang, 'readMarkdown')}</a> · <a href={`${config.repo}/blob/main/${post.file}`}>GitHub</a> · <a href={principlesPath}>{tr(L, 'Principles')}</a></p>
+				<Disclosure lang={L} file={post.file} sentences={disclosure} />
+				<p><a href={post.markdownPath}>{t(post.lang, 'readMarkdown')}</a> · <a href={principlesPath}>{tr(L, 'Principles')}</a></p>
 			</div>
 		</div>
 	</footer>

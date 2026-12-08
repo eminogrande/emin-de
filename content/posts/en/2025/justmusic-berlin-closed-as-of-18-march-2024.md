@@ -14,12 +14,6 @@ source: "medium"
 third_party_summary: false
 original_author: "JustMusic (notice)"
 cover: "../../../media/justmusic-berlin-closed-as-of-18-march-2024/01-2c9e749a.png"
-voice_check:
-  em_dash: 0
-  unobserved: 116
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/justmusic-berlin-closed-as-of-18-march-2024-a3b44b59ce5d"
 tldr:
   - "JustMusic Berlin closed as of 18 March 2024 after a long time without profit, under price pressure from online giants."

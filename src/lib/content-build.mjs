@@ -150,6 +150,7 @@ function errorList(file, data, sections, rel) {
 }
 
 import { displayAuthor, authorLabel } from './content-build-shared.mjs';
+import { disclosureMarkdown } from './disclosure.mjs';
 export { displayAuthor, authorLabel };
 
 // Canonical Markdown rendering: the .md mirror, llms-full.txt, JSON API, MCP and
@@ -164,8 +165,7 @@ export function postMarkdown(post) {
 		`${byline.join('. ')}. ${t(post.lang, 'published')} ${post.date}. ${t(post.lang, 'updated')} ${post.updated}.`,
 		`Canonical: ${post.canonical}`,
 		...(post.originalUrl ? [`First published: ${post.originalUrl} (${post.date})`] : []),
-		`Category: ${post.category}. Format: ${post.format}. Language: ${post.lang}.`,
-		`Provenance: ${post.provenance}. AI-assisted: ${post.aiAssisted}. Reviewed by a human: ${post.reviewedByHuman}.${post.thirdPartySummary ? ' Summary of third-party material.' : ''}`,
+		`${disclosureMarkdown(post)}${post.thirdPartySummary ? ' Summary of third-party material.' : ''}`,
 		''
 	);
 	if (post.video) lines.push(`Video: [${post.video.title || post.title}](${post.video.url})`, '');

@@ -13,13 +13,7 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/if-i-had-to-pick-one-age-when-kids-become-liars-four/cover.webp"
-voice_check:
-  em_dash: 30
-  unobserved: 323
-emin_check_pct: null
 tags: ["psychology", "child-development", "lying", "theory-of-mind"]
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/if-i-had-to-pick-one-age-when-kids-become-liars-four/"
 tldr:
   - "If I have to pick one age where lying becomes a deliberate tool, it's four."

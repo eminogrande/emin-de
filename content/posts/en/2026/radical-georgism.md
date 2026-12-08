@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: true
 cover: "../../../media/radical-georgism/cover.webp"
-voice_check:
-  em_dash: 4
-  unobserved: 316
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/radical-georgism/"
 tldr:
   - "A conversation from early 2026 argues that blockchains could finally make a Land Value Tax work, with no human assessor to bribe."

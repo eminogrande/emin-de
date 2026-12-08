@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: true
 cover: "../../../media/lightning-network-deep-dive-architecture-and-implementation/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 92
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/lightning-network-deep-dive-architecture-and-implementation/"
 tldr:
   - "Laolu \"Roasbeef\" Osuntokun explains how Lightning channels, revocation and HTLCs work, and how LND is built."

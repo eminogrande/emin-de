@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/from-sound-waves-to-black-holes-a-journey-through-information-theory/01-b7e5458b.png"
-voice_check:
-  em_dash: 2
-  unobserved: 116
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/from-sound-waves-to-black-holes-a-journey-through-information-theory-f3dafc861e32"
 tldr:
   - "It started with one question: could sound or electromagnetic waves carry the missing information from black holes?"

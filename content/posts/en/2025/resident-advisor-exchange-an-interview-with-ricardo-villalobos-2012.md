@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: true
 cover: "../../../media/resident-advisor-exchange-an-interview-with-ricardo-villalobos-2012/cover.webp"
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
-voice_check:
-  em_dash: 32
-  unobserved: 423
-emin_check_pct: null
 original_url: "https://emino.app/posts/resident-advisor-exchange-an-interview-with-ricardo-villalob/"
 tldr:
   - "In RA Exchange 100 from around 2012, Todd L. Burns talks to Ricardo Villalobos about his back, vinyl, the internet, parties and his ECM album with Max Loderbauer."

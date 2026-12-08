@@ -10,15 +10,9 @@ author: "ai-desk"
 provenance: "ai_generated"
 ai_assisted: true
 reviewed_by_human: false
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 source: "medium"
 third_party_summary: false
 cover: "../../../media/5-packages-are-looking-for-funding-run-npm-fund-for-details-pionext-org/01-3ad92161.png"
-voice_check:
-  em_dash: 1
-  unobserved: 126
-emin_check_pct: null
 original_url: "https://medium.com/@em/5-packages-are-looking-for-funding-run-npm-fund-for-details-pionext-org-1fb8a8d36b9e"
 tldr:
   - "NPM Fund is an idea for a continuous token market per npm package, like pump.fun for open source funding."

@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/untersuchung-elektromagnetischer-beitraege-zur-dynamik-von-schwarzen-loechern-ei/01-8c8165a4.png"
-voice_check:
-  em_dash: 0
-  unobserved: 225
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/untersuchung-elektromagnetischer-beitr%C3%A4ge-zur-dynamik-von-schwarzen-l%C3%B6chern-ein-f130917f8c89"
 tldr:
   - "Schwarze Löcher könnten bei Verschmelzungen kurzzeitig geladen sein und so Signale senden, die Gravitationswellen allein nicht zeigen."

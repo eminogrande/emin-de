@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/electromagnetic-field-theories-of-consciousness/cover.webp"
-voice_check:
-  em_dash: 11
-  unobserved: 202
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/2026-02-21-100002-electromagnetic-field-theories-of-consciousness/"
 tldr:
   - "Field theories say consciousness is what the brain's electric activity does as a whole, not what single neurons compute."

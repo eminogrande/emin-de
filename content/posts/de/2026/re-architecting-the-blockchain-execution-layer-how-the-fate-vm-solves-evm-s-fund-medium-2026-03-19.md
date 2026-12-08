@@ -24,9 +24,9 @@ Wenn du diesen Artikel liest und Lust hast, mit mir, Emin Mahrt, an ähnlich coo
 
 Wenn man sich die Ethereum Virtual Machine (EVM) aus der Perspektive von Sprachdesign und Low-Level-Laufzeitsicherheit ansieht, erkennt man viele Engpässe in der Architektur. Die EVM ist eine untypisierte, stackbasierte Maschine mit einem flachen Speichermodell, die stark auf Low-Level-Byte-Manipulation, beliebige Sprünge und rohe 256-Bit-Wörter setzt. Damit ließ sich das frühe Smart-Contract-Ökosystem bootstrappen, aber diese Designentscheidungen führten zu aufgeblähtem Bytecode, langsamer Ausführung und häufigen Sicherheitslücken.
 
-In einem technischen Deep Dive erklärt Dr. Erik Stenman die Architektur der Fast Aeternity Transaction Engine (FATE), einer High-Level-, stark typisierten virtuellen Maschine, die gebaut wurde, um die alten Fehler der EVM zu beheben. Indem Stenman und sein Team neu dachten, wie eine Blockchain-VM mit State, Speicher und Code-Ausführung umgeht, bekamen sie eine Ausführungsumgebung, in der der kompilierte Code praktisch 10-mal kleiner ist und 3-mal schneller läuft als das EVM-Äquivalent davor.
+In einem technischen Vortrag erklärt Dr. Erik Stenman die Architektur der Fast Aeternity Transaction Engine (FATE), einer High-Level-, stark typisierten virtuellen Maschine, die gebaut wurde, um die alten Fehler der EVM zu beheben. Indem Stenman und sein Team neu dachten, wie eine Blockchain-VM mit State, Speicher und Code-Ausführung umgeht, bekamen sie eine Ausführungsumgebung, in der der kompilierte Code praktisch 10-mal kleiner ist und 3-mal schneller läuft als das EVM-Äquivalent davor.
 
-Das hat Stenman getan, um das Ethereum-EVM-Paradigma besser zu machen.
+Das hat Stenman getan, um die EVM besser zu machen.
 
 ## Typisierte Variablen statt flachem Speicher
 

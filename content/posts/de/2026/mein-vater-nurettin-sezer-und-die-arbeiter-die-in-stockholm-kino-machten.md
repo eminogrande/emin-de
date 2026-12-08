@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/mein-vater-nurettin-sezer-und-die-arbeiter-die-in-stockholm-kino-machten/01-653aaa46.png"
-voice_check:
-  em_dash: 0
-  unobserved: 451
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/mein-vater-nurettin-sezer-und-die-arbeiter-die-in-stockholm-kino-machten-3e29e0dce91b"
 tldr:
   - "Mein Vater Nurettin \"Nuri\" Sezer brachte in Stockholm türkische Filmemacher mit Arbeitsmigranten und deren Geld zusammen."

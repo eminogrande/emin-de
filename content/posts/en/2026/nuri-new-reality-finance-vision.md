@@ -10,14 +10,8 @@ author: "emin"
 provenance: "mixed"
 ai_assisted: true
 reviewed_by_human: false
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 5
-  unobserved: 66
-emin_check_pct: null
 original_url: "https://medium.com/@em/nuri-new-reality-finance-vision-a25c3f95738d"
 tldr:
   - "Nuri wants to make digital ownership as easy as Face ID and as secure as a physical vault, for everyone worldwide."

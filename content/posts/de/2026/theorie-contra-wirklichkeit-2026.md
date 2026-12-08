@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 5
-  unobserved: 652
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/theorie-contra-wirklichkeit-2026-e1f292c7ee5e"
 tldr:
   - "2005 habe ich in meiner Abiturarbeit geschrieben, dass man sich nicht komplett vor Manipulation schützen kann."

@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/a-guide-to-affordable-solar-power-in-zanzibar-harnessing-the-sun-s-energy-sidest/01-4b383433.png"
-voice_check:
-  em_dash: 0
-  unobserved: 205
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/a-guide-to-affordable-solar-power-in-zanzibar-harnessing-the-suns-energy-sidestepping-pitfalls-7181fb60620a"
 tldr:
   - "Zanzibar gets around 3,000 hours of sun a year, and solar parts can be imported tax-free."

@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/power-to-the-baking-soda/01-f0325655.jpeg"
-voice_check:
-  em_dash: 0
-  unobserved: 197
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/power-to-the-baking-soda-185e71cd69c5"
 tldr:
   - "Baking soda is sodium bicarbonate, and it does a lot more than make cakes rise."

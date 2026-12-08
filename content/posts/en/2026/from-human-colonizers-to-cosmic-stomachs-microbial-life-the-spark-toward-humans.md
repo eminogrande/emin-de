@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/from-human-colonizers-to-cosmic-stomachs-microbial-life-the-spark-toward-humans/IMG_7971.jpeg"
-voice_check:
-  em_dash: 26
-  unobserved: 564
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/from-human-colonizers-to-cosmic-stomachs-microbial-life-the-/"
 tldr:
   - "Humans host a huge, mostly microbial biodiversity, and the only animals constantly living on us are mainly Demodex mites."

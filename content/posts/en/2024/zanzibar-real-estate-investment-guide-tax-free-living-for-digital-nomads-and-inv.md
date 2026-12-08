@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/zanzibar-real-estate-investment-guide-tax-free-living-for-digital-nomads-and-inv/01-eccaab87.png"
-voice_check:
-  em_dash: 0
-  unobserved: 196
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/zanzibar-real-estate-investment-guide-tax-free-living-for-digital-nomads-and-investors-with-zipa-e24d9d7090d1"
 tldr:
   - "Invest $100k+ in Zanzibar real estate through ZIPA and you can get a 100% exemption from income tax on your worldwide income."

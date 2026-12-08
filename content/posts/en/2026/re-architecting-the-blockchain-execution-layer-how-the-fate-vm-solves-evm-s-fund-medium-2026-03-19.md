@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/re-architecting-the-blockchain-execution-layer-how-the-fate-vm-solves-evm-s-fund-medium-2026-03-19/01-eec7f941.png"
-voice_check:
-  em_dash: 2
-  unobserved: 205
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/re-architecting-the-blockchain-execution-layer-how-the-fate-vm-solves-evms-fundamental-flaws-ddcb8f74b251"
 tldr:
   - "Dr. Erik Stenman built FATE, a typed VM for Aeternity, to fix the design flaws of the EVM."
@@ -39,9 +33,9 @@ If you read this article and feel interested in working with me, Emin Mahrt, on 
 
 When you look at the Ethereum Virtual Machine (EVM) from the side of language design and low-level runtime safety, you see a lot of bottlenecks in the architecture. The EVM is an untyped, stack-based machine with a flat memory model, and it relies heavily on low-level byte manipulation, arbitrary jumps and raw 256-bit words. That worked to bootstrap the early smart contract ecosystem, but these design choices led to bloated bytecode, slow execution and frequent security holes.
 
-In a technical deep dive, Dr. Erik Stenman explains the architecture of the Fast Aeternity Transaction Engine (FATE), a high-level, strongly-typed virtual machine built to fix the old mistakes of the EVM. By rethinking how a blockchain VM handles state, memory and code execution, Stenman and his team got an execution environment where the compiled code is virtually 10 times smaller and runs 3 times faster than the EVM equivalent before it.
+In a technical talk, Dr. Erik Stenman explains the architecture of the Fast Aeternity Transaction Engine (FATE), a high-level, strongly-typed virtual machine built to fix the old mistakes of the EVM. By rethinking how a blockchain VM handles state, memory and code execution, Stenman and his team got an execution environment where the compiled code is virtually 10 times smaller and runs 3 times faster than the EVM equivalent before it.
 
-This is what Stenman did to make the Ethereum EVM paradigm better.
+This is what Stenman did to make the EVM better.
 
 ## Typed variables instead of flat memory
 

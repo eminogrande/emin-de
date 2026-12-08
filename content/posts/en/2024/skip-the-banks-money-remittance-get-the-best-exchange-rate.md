@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/skip-the-banks-money-remittance-get-the-best-exchange-rate/01-b9518e2d.png"
-voice_check:
-  em_dash: 0
-  unobserved: 156
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/skip-the-banks-money-remittance-get-the-best-exchange-rate-972f1ce0cebd"
 tldr:
   - "Crypto makes sending money to Tanzania and changing currency cheaper than banks and the usual remittance services."

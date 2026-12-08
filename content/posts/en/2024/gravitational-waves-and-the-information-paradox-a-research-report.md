@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/gravitational-waves-and-the-information-paradox-a-research-report/01-daee18a3.jpeg"
-voice_check:
-  em_dash: 0
-  unobserved: 235
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/gravitational-waves-and-the-information-paradox-a-research-report-6cbb30c577f6"
 tldr:
   - "Gravitational waves let us see black hole and neutron star mergers and might help with the black hole information paradox."

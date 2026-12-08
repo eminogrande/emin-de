@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/the-echoes-of-cold-war-diplomacy-romania-tanzania-zanzibar-and-the-legacy-of-the/01-04b74700.jpeg"
-voice_check:
-  em_dash: 13
-  unobserved: 355
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/the-echoes-of-cold-war-diplomacy-romania-tanzania-zanzibar-and-the-legacy-of-the-1972-visa-10c2415eacf9"
 tldr:
   - "Romania is the only European country whose citizens get visa free access to Tanzania, including Zanzibar."

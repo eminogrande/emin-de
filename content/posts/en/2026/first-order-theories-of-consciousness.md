@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/first-order-theories-of-consciousness/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 20
-emin_check_pct: 60
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/2026-02-21-100007-first-order-theories-of-consciousness/"
 tldr:
   - "A plain-words guide to the first-order theories column of my consciousness map: Dretske, Lamme, Carruthers, Tye, Transparency and Direct Realism."

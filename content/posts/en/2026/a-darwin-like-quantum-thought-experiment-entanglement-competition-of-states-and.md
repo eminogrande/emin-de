@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/a-darwin-like-quantum-thought-experiment-entanglement-competition-of-states-and/cover.webp"
-voice_check:
-  em_dash: 12
-  unobserved: 277
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/a-darwin-like-quantum-thought-experiment-entanglement-compet/"
 tldr:
   - "Entanglement is correlation, not a remote control, and no-signaling rules out using it to change B's surroundings."

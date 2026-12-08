@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: true
 cover: "../../../media/the-mystery-of-the-simons-cone-the-day-geometry-broke/cover.webp"
-voice_check:
-  em_dash: 5
-  unobserved: 101
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/the-mystery-of-the-simons-cone-the-day-geometry-broke/"
 tldr:
   - "A summary of Jim Simons' MoMath talk about the Simons Cone."

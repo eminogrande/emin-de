@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: true
 cover: "../../../media/jim-simons-my-life-in-mathematics-finance-and-philanthropy/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 136
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/jim-simons-my-life-in-mathematics-finance-and-philanthropy/"
 tldr:
   - "A summary of Jim Simons' MoMath talk on his path from code breaking and geometry to Renaissance Technologies."

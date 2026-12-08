@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/dualisms-a-comparative-map/cover.webp"
-voice_check:
-  em_dash: 2
-  unobserved: 196
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/2026-02-21-014000-dualisms-a-comparative-map/"
 tldr:
   - "Dualism says the mind can't be fully reduced to physical stuff."

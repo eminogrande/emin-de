@@ -1,4 +1,6 @@
 ---
+import Disclosure from '../components/Disclosure.astro';
+import { PAGE_SOURCES } from '../lib/disclosure.mjs';
 import Base from '../layouts/Base.astro';
 import { renderHtml } from '../lib/markdown.mjs';
 import { markdownForPath } from '../content/pages.mjs';
@@ -25,4 +27,5 @@ const ga = SITE.analytics.ga4;
 		</p>
 		<script is:inline set:html={`document.querySelectorAll('[data-consent]').forEach(function(b){b.addEventListener('click',function(){localStorage.setItem('analytics-consent',b.dataset.consent);b.textContent+=' \u2713';});});`} />
 	)}
+	<Disclosure lang="en" file={PAGE_SOURCES['/privacy']} />
 </Base>

@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: true
 cover: "../../../media/the-40-billion-secret-9-lessons-from-the-chocolate-king-who-built-an-empire-in-t/cover.jpg"
-voice_check:
-  em_dash: 5
-  unobserved: 149
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/the-40-billion-secret-9-lessons-from-the-chocolate-king-who-/"
 tldr:
   - "A summary of a video about Michele Ferrero, who built the Ferrero Group behind Nutella, Kinder and Tic Tac."

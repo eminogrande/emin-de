@@ -76,6 +76,4 @@ Yani bu mimari, yazılım tabanlı cüzdanlardaki beş ana saldırı vektörün�
 
 Bitcoin self-custody'sini platform fark etmeksizin güvenli hale getirmenin; seed phrase'siz, eklentisiz ve client yazılım yığınına güvenmek zorunda kalmadan izlenebilecek pratik yolu bu.
 
-Gerekirse bu işi resmi bir spesifikasyona, güvenlik analizine veya uygulamak isteyen yazılımcılar için bir rehbere dönüştürebiliriz.
-
 ![IMG_6836](../../../media/a-passkey-derived-2-of-2-taproot-wallet-architecture-eliminating-seed-phrases-mi/IMG_6836.jpeg)

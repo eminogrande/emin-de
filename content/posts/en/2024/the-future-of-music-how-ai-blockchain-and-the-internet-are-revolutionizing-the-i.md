@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/the-future-of-music-how-ai-blockchain-and-the-internet-are-revolutionizing-the-i/01-e9523d5c.png"
-voice_check:
-  em_dash: 0
-  unobserved: 100
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/the-future-of-music-how-ai-blockchain-and-the-internet-are-revolutionizing-the-industry-6bd0b0c970d0"
 tldr:
   - "AI, blockchain and the internet let artists do from home what big labels used to take most of the profits for."

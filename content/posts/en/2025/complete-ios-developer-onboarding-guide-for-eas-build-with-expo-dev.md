@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/complete-ios-developer-onboarding-guide-for-eas-build-with-expo-dev/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 53
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/complete-ios-developer-onboarding-guide-for-eas-build-with-expo-dev/"
 tldr:
   - "A new iOS developer can build with EAS Build and Expo without a Mac."

@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/building-lightning-fast-static-sites-with-hugo-in-2025/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 47
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/building-with-hugo-2025/"
 tldr:
   - "Hugo builds sites in milliseconds and handles thousands of pages in seconds."

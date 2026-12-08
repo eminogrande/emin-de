@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/i-asked-my-mac-how-much-ai-i-burned-it-found-45-billion-token-events/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 268
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/i-asked-my-mac-how-much-ai-i-burned-it-found-45-billion-toke/"
 tldr:
   - "I audited every AI tool I could find on my Mac and found about 45 billion token-events."

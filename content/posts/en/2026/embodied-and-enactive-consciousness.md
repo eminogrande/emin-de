@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/embodied-and-enactive-consciousness/cover.webp"
-voice_check:
-  em_dash: 2
-  unobserved: 27
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/2026-02-21-100005-embodied-and-enactive-consciousness/"
 tldr:
   - "This column of my consciousness map looks at consciousness through the body and what the body does."

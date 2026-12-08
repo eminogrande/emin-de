@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/a-conversation-with-deerbln-inking-love-onto-the-streets-of-berlin/01-e52ee9e7.png"
-voice_check:
-  em_dash: 3
-  unobserved: 89
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/a-conversation-with-deerbln-inking-love-onto-the-streets-of-berlin-90de908ab71b"
 tldr:
   - "Christian Rothenhagen, known as deerBLN, puts tiles on Berlin's streets as an expression of his love for the city."

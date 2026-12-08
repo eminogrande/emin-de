@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/bridges-between-philosophy-and-physics/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 158
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/bridges-between-philosophy-and-physics/"
 tldr:
   - "I asked an AI to explain to my girlfriend, in easy words, the bridges between philosophy and physics."

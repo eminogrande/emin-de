@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
-voice_check:
-  em_dash: 0
-  unobserved: 181
-emin_check_pct: 54
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/re-architecting-the-blockchain-execution-layer-how-the-fate-/"
 tldr:
   - "Dr. Erik Stenman designed FATE, Aeternity's strongly typed VM, to fix the old mistakes of the EVM."

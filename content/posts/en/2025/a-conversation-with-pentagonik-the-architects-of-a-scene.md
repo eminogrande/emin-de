@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/a-conversation-with-pentagonik-the-architects-of-a-scene/01-8bcfc770.png"
-voice_check:
-  em_dash: 1
-  unobserved: 107
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/a-conversation-with-pentagonik-the-architects-of-a-scene-b93016162163"
 tldr:
   - "proud magazine talked with Don and Kai, two founders of the Berlin netlabel and event series Pentagonik."

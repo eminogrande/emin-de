@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/not-your-keys-not-your-coins-the-passkey-edition/01-05a18f2a.png"
-voice_check:
-  em_dash: 17
-  unobserved: 110
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/not-your-keys-not-your-coins-the-passkey-edition-5cc0f79a00af"
 tldr:
   - "Microsoft terminated the VeraCrypt developer's signing account with no warning and no appeal. That is coming for custodial passkey wallets too."

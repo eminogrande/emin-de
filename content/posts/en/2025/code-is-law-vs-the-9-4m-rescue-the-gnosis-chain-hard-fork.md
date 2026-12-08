@@ -10,15 +10,9 @@ author: "ai-desk"
 provenance: "ai_generated"
 ai_assisted: true
 reviewed_by_human: false
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/code-is-law-vs-the-9-4m-rescue-the-gnosis-chain-hard-fork/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 153
-emin_check_pct: null
 original_url: "https://emino.app/posts/code-is-law-vs-the-9-4m-rescue-the-gnosis-chain-hard-fork/"
 tldr:
   - "In December 2025 Gnosis Chain hard forked to recover $9.4M stolen in the Balancer hack."

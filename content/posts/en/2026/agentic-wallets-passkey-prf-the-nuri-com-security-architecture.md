@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/agentic-wallets-passkey-prf-the-nuri-com-security-architecture/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 75
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/agentic-wallets-passkey-prf-the-nuri-com-security-architectu/"
 tldr:
   - "At nuri.com we derive wallet keys from the passkey PRF extension, so no seed phrase or secret is stored."

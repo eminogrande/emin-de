@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/how-email-to-blog-publishing-works-on-emino-app/cover.webp"
-voice_check:
-  em_dash: 1
-  unobserved: 96
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/how-email-to-blog-publishing-works-on-emino-app/"
 tldr:
   - "Mail to post@emino.app lands in Postfix, sits in a Maildir and gets read by an importer."
@@ -30,7 +24,7 @@ basically:
   setting-it-up: "Eight steps from DNS records to Nginx, with every command you need to rebuild it."
   monitoring-and-fixing-it: "Watch cert expiry and the logs, and send yourself a test mail every now and then."
 ---
-This is the whole technical path from an email to post@emino.app to a published post on my blog. It covers DNS and TLS, SMTP and IMAP, the filtering and validation, and what the importer does inside. The flowchart at the end now also shows the sender checks and the parsing.
+This is the whole technical path from an email to post@emino.app to a published post on my blog. It covers DNS and TLS, SMTP and IMAP, the filtering and validation, and what the importer does inside.
 
 ## The short version
 

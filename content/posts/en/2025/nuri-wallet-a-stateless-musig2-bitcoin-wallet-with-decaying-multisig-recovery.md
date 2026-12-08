@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/nuri-wallet-a-stateless-musig2-bitcoin-wallet-with-decaying-multisig-recovery/cover.jpg"
-voice_check:
-  em_dash: 0
-  unobserved: 287
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/nuri-wallet-a-stateless-musig2-bitcoin-wallet-with-decaying-/"
 tldr:
   - "Nuri Wallet combines MuSig2 Schnorr signatures, passkey keys derived with WebAuthn PRF, an NFC hardware card and a 2FA server co-signer."

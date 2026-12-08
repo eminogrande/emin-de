@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/a-cryptographically-safe-method-for-zero-confirmation-bitcoin-acceptance/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 103
-emin_check_pct: 57
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/a-cryptographically-safe-method-for-zero-confirmation-bitcoi/"
 tldr:
   - "A zero-confirmation payment is only safe if the payer cannot create any other valid spend of the same UTXO."

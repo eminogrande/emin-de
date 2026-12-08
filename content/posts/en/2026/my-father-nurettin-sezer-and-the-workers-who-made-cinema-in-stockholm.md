@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/my-father-nurettin-sezer-and-the-workers-who-made-cinema-in-stockholm/01-30a05600.png"
-voice_check:
-  em_dash: 0
-  unobserved: 372
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/my-father-nurettin-sezer-and-the-workers-who-made-cinema-in-stockholm-831f6ed13e52"
 tldr:
   - "Hasan Gül came to Sweden at sixteen, acted in Otobüs and later financed and starred in Gül Hasan."

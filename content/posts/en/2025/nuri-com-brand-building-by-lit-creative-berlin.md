@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: true
 cover: "../../../media/nuri-com-brand-building-by-lit-creative-berlin/01-45ea3545.png"
-voice_check:
-  em_dash: 0
-  unobserved: 32
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/nuri-com-brand-building-by-lit-creative-berlin-1353c0ff2abb"
 tldr:
   - "The Berlin agency LIT Creative rebranded Bitwala as Nuri, so it speaks to far more people than crypto users."

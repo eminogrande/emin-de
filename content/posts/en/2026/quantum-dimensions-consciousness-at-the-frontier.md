@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/quantum-dimensions-consciousness-at-the-frontier/cover.webp"
-voice_check:
-  em_dash: 2
-  unobserved: 226
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/2026-02-21-011000-quantum-and-dimensions-consciousness-frontiers/"
 tldr:
   - "Quantum theories of consciousness ask if classical neuroscience is enough, or if consciousness needs deeper physics."

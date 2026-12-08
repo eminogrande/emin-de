@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/the-electric-revolution-how-the-guitar-and-amplifier-transformed-global-music/01-d5eba4eb.jpeg"
-voice_check:
-  em_dash: 8
-  unobserved: 311
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/the-electric-revolution-how-the-guitar-and-amplifier-transformed-global-music-11a443009d69"
 tldr:
   - "In the 1930s the pickup and the amplifier turned the guitar into a new instrument."

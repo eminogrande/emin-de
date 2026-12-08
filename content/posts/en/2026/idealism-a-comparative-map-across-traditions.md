@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/idealism-a-comparative-map-across-traditions/cover.webp"
-voice_check:
-  em_dash: 5
-  unobserved: 372
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/2026-02-20-233000-idealism-a-comparative-map-across-traditions/"
 tldr:
   - "Idealism holds that consciousness is fundamental and the physical world comes second."

@@ -14,12 +14,6 @@ source: "emino.app"
 third_party_summary: false
 original_title: ""
 cover: "../../../media/untitled-state-diagram/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 87
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts//"
 tldr:
   - "A Mermaid state diagram of special and general relativity, how they replaced Newtonian mechanics and how quantum gravity connects."

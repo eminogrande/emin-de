@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/the-complexities-of-governance-among-humans-in-blockchain-and-open-source-softwa/01-0d496ec8.png"
-voice_check:
-  em_dash: 0
-  unobserved: 43
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/the-complexities-of-governance-among-humans-in-blockchain-and-open-source-software-development-faef01a467ef"
 tldr:
   - "Decentralized governance is hard, because miners, users and developers all want different things."

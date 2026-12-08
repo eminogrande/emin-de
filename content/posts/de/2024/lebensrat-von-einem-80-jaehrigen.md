@@ -14,12 +14,6 @@ source: "medium"
 third_party_summary: false
 original_author: "Pat Divilly"
 cover: "../../../media/lebensrat-von-einem-80-jaehrigen/01-4959cfad.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 113
-emin_check_pct: null
-voice_rewrite: "framing-only"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/lebensrat-von-einem-80-j%C3%A4hrigen-cebeb05bd97a"
 tldr:
   - "50 Ratschläge eines 80 Jährigen, ein Text von Pat Divilly, aus dem Englischen übersetzt."

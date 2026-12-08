@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 20
-  unobserved: 387
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/cracked-lips-neon-urine-and-two-people-who-took-the-same-pill-c5a34ee079c5"
 tldr:
   - "I took a high-dose B supplement, my cracked mouth corner healed and my sleep got better. My partner took the same pill and couldn't sleep at all."

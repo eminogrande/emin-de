@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/nuri-wallet-visa-karte-banking-der-neustart-2026/01-e435c3f1.jpeg"
-voice_check:
-  em_dash: 0
-  unobserved: 16
-emin_check_pct: null
-voice_rewrite: "none"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/nuri-wallet-visa-karte-banking-der-neustart-2026-9bce65657b4e"
 tldr:
   - "2012 hörte ich zum ersten Mal von Bitcoin: Internetgeld, das wirklich dir gehört, wie Cash, aber digital."

@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/die-unendliche-geschichte-des-universums/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 287
-emin_check_pct: 51
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/die-unendliche-geschichte-des-universums/"
 tldr:
   - "Ein Gedankenexperiment: Der Anfang des Universums ist wie Pi eine Asymptote, die wir nie erreichen."

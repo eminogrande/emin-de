@@ -16,7 +16,7 @@ image: "/media/how-email-to-blog-publishing-works-on-emino-app/cover.webp"
 tldr: ["post@emino.app adresine gelen e-posta Postfix'e düşüyor, Maildir'de bekletiliyor ve importer tarafından okunuyor.", "Importer göndereni izin listesinden kontrol ediyor, e-postayı Markdown formatına çevirip build sürecini tetikliyor.", "Tek bir Let's Encrypt sertifikası Nginx, Postfix ve Dovecot'u kapsıyor; certbot ise yenileme işlemlerini otomatik hallediyor."]
 sections: [{"basically": "DNS, bir adet TLS sertifikası, Postfix, IMAP için Dovecot, bir importer ve statik bloğu sunan Nginx."}, {"basically": "İzin listesindeki kişiden gelen e-postanın konusu başlık, içeriği Markdown oluyor; ardından build ve deploy süreci başlıyor."}, {"basically": "DNS kayıtlarından Nginx'e kadar sekiz adım, sistemi baştan kurman için gereken tüm komutlar burada."}, {"basically": "Sertifika süresini ve logları takip et, ara sıra kendine test e-postası göndermeyi de unutma."}]
 ---
-post@emino.app adresine gelen bir e-postanın blogumda yayınlanan bir yazıya dönüşme sürecindeki tüm teknik detaylar burada. DNS ve TLS yapılandırmasından SMTP ve IMAP trafiğine, filtreleme ve doğrulama süreçlerinden içe aktarıcının (importer) arka planda yaptıklarına kadar her şeyden bahsettim. Yazının sonundaki akış şemasında gönderen kontrolleri ve ayrıştırma (parsing) işlemleri de net bir şekilde görünüyor.
+post@emino.app adresine gelen bir e-postanın blogumda yayınlanan bir yazıya dönüşme sürecindeki tüm teknik detaylar burada. DNS ve TLS yapılandırmasından SMTP ve IMAP trafiğine, filtreleme ve doğrulama süreçlerinden içe aktarıcının (importer) arka planda yaptıklarına kadar her şeyden bahsettim.
 
 ## Kısa versiyon
 

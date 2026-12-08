@@ -12,8 +12,6 @@ author: emin
 provenance: mixed
 ai_assisted: true
 reviewed_by_human: false
-review_status: draft-emin-voice
-voice_rewrite: v1
 tags: ["bitcoin", "mining", "mtgox", "2013", "difficulty", "wallet"]
 source_links:
   - { title: "Eurostat nrg_pc_204, Haushaltsstrompreise", url: "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table", note: "Deutschland, 2. Halbjahr 2013, 0,2921 Euro je kWh." }

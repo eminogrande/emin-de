@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: true
 cover: "../../../media/the-medium-of-exchange-era-key-takeaways-from-lightning-berlin-2025/cover.webp"
-voice_check:
-  em_dash: 3
-  unobserved: 156
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/the-medium-of-exchange-era-key-takeaways-from-lightning-berl/"
 tldr:
   - "Day one of Lightning++ Berlin 2025 was about Bitcoin as money people spend, not only digital gold."

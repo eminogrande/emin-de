@@ -10,15 +10,9 @@ author: "emin"
 provenance: "mixed"
 ai_assisted: true
 reviewed_by_human: false
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 source: "medium"
 third_party_summary: false
 cover: "../../../media/the-watermarker-probabilistic-word-choice-biasing-as-a-statistical-fingerprint-i/01-34df8564.jpeg"
-voice_check:
-  em_dash: 3
-  unobserved: 209
-emin_check_pct: null
 original_url: "https://medium.com/@em/the-watermarker-probabilistic-word-choice-biasing-as-a-statistical-fingerprint-in-llm-outputs-and-9f398ccd88ef"
 tldr:
   - "The zero-width characters in ChatGPT answers were a bug. The real watermark sits in the word choice."

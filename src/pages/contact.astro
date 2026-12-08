@@ -1,4 +1,6 @@
 ---
+import Disclosure from '../components/Disclosure.astro';
+import { PAGE_SOURCES } from '../lib/disclosure.mjs';
 import Base from '../layouts/Base.astro';
 import { AUTHOR_NAME, AUTHOR_SAME_AS } from '../lib/site.mjs';
 
@@ -49,4 +51,5 @@ const contactSchema = {
 		Guest-post offers, link exchanges, paid placements and SEO outreach. Nothing on this site is for sale except
 		bulk corpus access through the <a href="/developers">x402 endpoint</a>, which needs no negotiation.
 	</p>
+	<Disclosure lang="en" file={PAGE_SOURCES['/contact']} />
 </Base>

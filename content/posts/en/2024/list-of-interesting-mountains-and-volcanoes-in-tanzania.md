@@ -10,14 +10,8 @@ author: "ai-desk"
 provenance: "ai_generated"
 ai_assisted: true
 reviewed_by_human: false
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 0
-  unobserved: 101
-emin_check_pct: null
 original_url: "https://medium.com/@em/list-of-interesting-mountains-and-volcanoes-in-tanzania-b382e547ec8c"
 tldr:
   - "Kilimanjaro, at 5,895 meters, is the highest mountain in Africa and the highest free-standing mountain in the world."

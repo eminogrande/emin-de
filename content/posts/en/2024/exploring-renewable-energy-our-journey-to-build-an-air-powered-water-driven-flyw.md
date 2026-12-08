@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 0
-  unobserved: 88
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/exploring-renewable-energy-our-journey-to-build-an-air-powered-water-driven-flywheel-ee204d1a9b59"
 tldr:
   - "In Zanzibar we are building a cheap prototype where rising air bubbles in water turn a flywheel."

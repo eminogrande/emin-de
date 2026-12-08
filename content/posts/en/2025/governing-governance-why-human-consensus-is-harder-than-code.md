@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/governing-governance-why-human-consensus-is-harder-than-code/cover.webp"
-voice_check:
-  em_dash: 5
-  unobserved: 117
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/governing-governance-why-human-consensus-is-harder-than-code/"
 tldr:
   - "Governance is the method of finding consensus between humans, and it gets harder the bigger the group."

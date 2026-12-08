@@ -15,7 +15,7 @@ reviewed_by_human: false
 tldr: ["İnce ayar (fine-tuning), önceden eğitilmiş bir modeli alıp kendi finansal verilerinizle eğitmeye devam etme sürecidir.", "Finansal verileri önce temizleyip standart hale getirmeniz, ardından buna uygun bir model seçmeniz gerekir.", "Eğitim adım adım ilerler. Piyasalar değiştikçe modelin denetlenmesi ve düzenli olarak güncellenmesi şarttır."]
 sections: [{"basically": "Zaten pek çok şeyi bilen bir model alın ve ona kendi özel finansal görevinizi öğretin."}, {"basically": "İşlemler, kullanıcı hareketleri, haberler ve sosyal medya paylaşımları... Başlamadan önce hepsini temizleyip standart hale getirin."}, {"basically": "Verinize en uygun modeli seçin, ardından küçük adımlarla ince ayar yapıp süreci tekrarlayın."}, {"basically": "Sonuçları ölçün, modelin kaçırdığı noktaları düzeltin ve piyasalar değiştikçe öğrenmeyi sürdürmesini sağlayın."}, {"basically": "Finans dünyası veriyle döner. Modellerine şimdiden ince ayar yapan şirketler yarışta bir adım öne geçer."}]
 ---
-Bu yazıyı [wordware.ai](http://wordware.ai) ve birkaç farklı modelin yardımıyla hazırladım.
+[wordware.ai](http://wordware.ai) ve birkaç farklı modelin yardımıyla hazırlandı.
 
 Finans dünyasında yapay zeka artık inovasyonun tam merkezinde. Birçok finansal hizmeti hem daha hızlı hem de daha ucuz hale getirdi. Ancak bu teknolojiden gerçekten verim almak istiyorsanız, önceden eğitilmiş bir modeli alıp kendi finansal süreçlerinize ve verilerinize göre fine-tune etmeniz, yani ince ayar yapmanız gerekiyor.
 

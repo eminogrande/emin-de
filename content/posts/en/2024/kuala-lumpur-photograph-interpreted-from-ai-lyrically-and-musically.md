@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/kuala-lumpur-photograph-interpreted-from-ai-lyrically-and-musically/01-208e6f41.png"
-voice_check:
-  em_dash: 1
-  unobserved: 149
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/kuala-lumpur-photograph-interpreted-from-ai-lyrically-and-musically-6b74805afca6"
 tldr:
   - "I gave an AI one photo from a high-rise in Kuala Lumpur and no other context."

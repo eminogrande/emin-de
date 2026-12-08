@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/understanding-the-relationship-between-gdp-per-capita-and-average-temperature/01-7c26c237.jpeg"
-voice_check:
-  em_dash: 0
-  unobserved: 144
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/understanding-the-relationship-between-gdp-per-capita-and-average-temperature-ef613553099c"
 tldr:
   - "A World Bank chart from 2021 shows a clear negative correlation between GDP per capita and average temperature."

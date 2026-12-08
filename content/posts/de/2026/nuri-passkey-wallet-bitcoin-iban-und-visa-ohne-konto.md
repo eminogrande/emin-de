@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 9
-  unobserved: 65
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/nuri-passkey-wallet-bitcoin-iban-und-visa-ohne-konto-ac719483e2bb"
 tldr:
   - "Nuri leitet aus einem Passkey eine selbstverwahrte Wallet ab, ganz ohne Konto, E-Mail oder Passwort."

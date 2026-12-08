@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/aave-dao-s-governance-showdown-the-fight-for-brand-ownership-and-token-alignment/cover.webp"
-voice_check:
-  em_dash: 7
-  unobserved: 203
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/aave-dao-s-governance-showdown-the-fight-for-brand-ownership/"
 tldr:
   - "Aave DAO is voting on moving the Aave brand assets, like domains, handles and repos, from Aave Labs to the DAO."

@@ -10,15 +10,9 @@ author: "ai-desk"
 provenance: "ai_generated"
 ai_assisted: true
 reviewed_by_human: false
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 source: "emino.app"
 third_party_summary: true
 cover: "../../../media/claudes-document-of-the-soul/cover.webp"
-voice_check:
-  em_dash: 21
-  unobserved: 1023
-emin_check_pct: null
 original_url: "https://emino.app/posts/claudes-document-of-the-soul/"
 tldr:
   - "Anthropic's soul document describes who Claude should be: very helpful, honest and safe."

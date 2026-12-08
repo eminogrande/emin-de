@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/how-i-used-ai-to-navigate-a-complex-orthodontic-case-in-east-africa-cbct-analysi/01-d414fd14.png"
-voice_check:
-  em_dash: 22
-  unobserved: 283
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/how-i-used-ai-to-navigate-a-complex-orthodontic-case-in-east-africa-cbct-analysis-provider-67dd379a81d7"
 tldr:
   - "Two dentists in Arusha failed with braces, so I used Claude to build the case file, find a specialist in Nairobi and prepare the consultation."

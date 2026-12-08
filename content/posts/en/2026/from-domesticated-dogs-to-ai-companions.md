@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: false
 cover: "../../../media/from-domesticated-dogs-to-ai-companions/01-27fce93a.jpeg"
-voice_check:
-  em_dash: 12
-  unobserved: 182
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/from-domesticated-dogs-to-ai-companions-026c6ab07c78"
 tldr:
   - "Capitalism breeds us like dogs: obedient, dependent and chasing cookies."

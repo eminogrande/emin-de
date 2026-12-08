@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/balaclava-and-rug/cover.webp"
-voice_check:
-  em_dash: 0
-  unobserved: 8
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/balaclava-and-rug/"
 tldr:
   - "I turned an orange balaclava gold and added big golden Bitcoin logos to a photo of a girl in a balaclava and rug."

@@ -37,7 +37,7 @@ Nuri.com (www.nuri.fund if you want to invest) is the first Hardware Wallet in C
 
 ## How to Protect Your Bitcoin (and Everything Else) from Hackers
 
-We’ve come a long way since the early days of Bitcoin. Back then, protecting your crypto meant writing down a seed phrase on paper and hoping it wouldn’t get lost. Today, we have more advanced tools, but with progress comes complexity—and new risks.
+We’ve come a long way since the early days of Bitcoin. Back then, protecting your crypto meant writing down a seed phrase on paper and hoping it wouldn’t get lost. Today, we have more advanced tools, but with progress come complexity and new risks.
 
 From stolen passwords to phishing attacks, the threats are evolving, and so must our approach to security. This is why I’ve spent the last years developing **NURI**, a biometric smart-card designed to simplify and secure your digital life.
 
@@ -77,7 +77,7 @@ NURI uses cutting-edge **Multi-Party Computation (MPC)** technology. Without get
 
 - **No Seed Phrases:** Your private keys are stored securely across multiple locations, so there’s no single point of failure.
 - **Biometric Protection:** Only your fingerprint can unlock the card, making it nearly impossible for anyone else to access your funds.
-- **Password-Free Access:** Log into your accounts and devices with FIDO passkey authentication—no passwords required.
+- **Password-Free Access:** Log into your accounts and devices with FIDO passkey authentication, no passwords required.
 
 And because it’s also a VISA debit card, you can spend your crypto as easily as swiping a regular card at the grocery store.
 
@@ -88,7 +88,7 @@ And because it’s also a VISA debit card, you can spend your crypto as easily a
 I built NURI to solve the biggest pain points of owning and using cryptocurrency.
 
 - **Protect Your Bitcoin:** With unhackable storage and no seed phrases to lose, your crypto is safer than ever.
-- **Spend Anywhere:** NURI combines the best of both worlds—a secure crypto wallet and a classic debit card.
+- **Spend Anywhere:** NURI combines the best of both worlds: a secure crypto wallet and a classic debit card.
 - **Replace Passwords:** Forget about weak, hackable passwords. Your fingerprint becomes your key to everything.
 
 It’s not just about security; it’s about making crypto and digital life more user-friendly for everyone.
@@ -97,7 +97,7 @@ It’s not just about security; it’s about making crypto and digital life more
 
 ## A Name with Purpose
 
-The name NURI holds personal meaning for me—it’s my father’s name. Using it for this card felt right because, like my father, this card represents strength, reliability, and trust. My mission is to ensure that anyone who buys Bitcoin or other cryptocurrencies has the tools to keep their funds safe and easily accessible.
+The name NURI holds personal meaning for me. It’s my father’s name. Using it for this card felt right because, like my father, this card represents strength, reliability, and trust. My mission is to ensure that anyone who buys Bitcoin or other cryptocurrencies has the tools to keep their funds safe and easily accessible.
 
 ---
 
@@ -115,7 +115,7 @@ Whether you’re a crypto enthusiast or just starting out, NURI is built for:
 
 Cryptocurrency adoption is growing rapidly, but so are the risks. Hackers are getting smarter, and traditional wallets and password systems just aren’t enough anymore.
 
-With NURI, you’re not just protecting your crypto—you’re protecting your entire digital life. And you’re doing it in a way that’s simple, secure, and convenient.
+With NURI, you’re not just protecting your crypto, you’re protecting your entire digital life. And you’re doing it in a way that’s simple, secure, and convenient.
 
 ---
 
@@ -129,6 +129,6 @@ If you’ve ever felt overwhelmed by the complexity of crypto or worried about t
 
 ## Let’s Build a Safer Future
 
-NURI is more than a product—it’s a tool for empowerment. It’s about giving you the confidence to navigate the digital world without fear.
+NURI is more than a product. It’s a tool for empowerment. It’s about giving you the confidence to navigate the digital world without fear.
 
 Please reach out to me if you want via +13103408213 via Signal or answer to this email / emin@nuri.com

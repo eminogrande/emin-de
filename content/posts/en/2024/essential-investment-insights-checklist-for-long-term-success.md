@@ -12,12 +12,6 @@ ai_assisted: true
 reviewed_by_human: false
 source: "medium"
 third_party_summary: false
-voice_check:
-  em_dash: 0
-  unobserved: 149
-emin_check_pct: 39
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/essential-investment-insights-checklist-for-long-term-success-8e3e5badec1c"
 tldr:
   - "Twelve long-term investing rules from 2020, each with a quote from back then and a few things to check."

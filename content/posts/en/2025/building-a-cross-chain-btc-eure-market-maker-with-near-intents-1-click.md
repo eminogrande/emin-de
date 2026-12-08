@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/building-a-cross-chain-btc-eure-market-maker-with-near-intents-1-click/cover.webp"
-voice_check:
-  em_dash: 30
-  unobserved: 173
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/building-a-cross-chain-btc-eure-market-maker-with-near-inten/"
 tldr:
   - "We built a full BTC to EURe swap stack: a mobile swap UI, a tester, a solver monitor and our own AMM solver."

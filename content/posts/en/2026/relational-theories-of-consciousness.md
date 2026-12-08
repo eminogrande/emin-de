@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: false
 cover: "../../../media/relational-theories-of-consciousness/cover.webp"
-voice_check:
-  em_dash: 2
-  unobserved: 32
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://emino.app/posts/2026-02-21-100006-relational-theories-of-consciousness/"
 tldr:
   - "The relational column of my consciousness map looks at how consciousness works through relations."

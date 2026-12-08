@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "emino.app"
 third_party_summary: true
 cover: "../../../media/the-song-that-burned-down-a-republic-the-story-of-fela-kuti-s-zombie/cover.jpg"
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
-voice_check:
-  em_dash: 0
-  unobserved: 207
-emin_check_pct: null
 original_url: "https://emino.app/posts/the-song-that-burned-down-a-republic-the-story-of-fela-kuti-/"
 tldr:
   - "In 1976 Fela Kuti released Zombie, a song that mocks Nigerian soldiers as robots who only move on command."

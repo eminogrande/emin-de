@@ -13,12 +13,6 @@ reviewed_by_human: false
 source: "medium"
 third_party_summary: true
 cover: "../../../media/predictive-history-a-bullshit-fact-check-by-venice/01-9f4a45d1.png"
-voice_check:
-  em_dash: 1
-  unobserved: 371
-emin_check_pct: null
-voice_rewrite: "v1"
-review_status: "draft-emin-voice"
 original_url: "https://medium.com/@em/predictive-history-a-bullshit-fact-check-by-venice-4d5165d9c962"
 tldr:
   - "A summary of Predictive History's \"The Iran Trap\", a video that a year ago nearly predicted today's war between Israel and Iran."
