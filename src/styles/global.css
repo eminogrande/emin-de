@@ -215,6 +215,8 @@ main { display: block; }
 .prose figcaption { color: var(--muted); margin-top: 0.5rem; }
 .prose blockquote { margin: 2.5rem 0; padding-left: 1.5rem; border-left: 2px solid var(--accent); color: var(--heading); }
 .prose blockquote p:last-child { margin-bottom: 0; }
+.about-prose blockquote { max-width: 100%; padding: 1.5rem; border: 1px solid var(--rule); border-left: 2px solid var(--accent); background: var(--paper-2); overflow-wrap: anywhere; }
+.about-prose blockquote > :last-child { margin-bottom: 0; }
 .prose hr { border: 0; height: 0; margin: 3rem 0; }
 .prose ul, .prose ol { padding-left: 1.4rem; margin: 0 0 1.5rem; }
 .prose li { margin-bottom: 0.5rem; }
