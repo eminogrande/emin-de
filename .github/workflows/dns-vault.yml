@@ -1,0 +1,36 @@
+name: dns-vault
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Point vault.emin.de at the self-hosted Bitwarden server
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          api='https://api.cloudflare.com/client/v4'
+          auth="Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"
+
+          zone_response="$(curl -fsS -H "$auth" "${api}/zones?name=emin.de&status=active")"
+          zone_id="$(jq -r '.result[0].id // empty' <<<"$zone_response")"
+          test -n "$zone_id"
+
+          existing="$(curl -fsS -H "$auth" "${api}/zones/${zone_id}/dns_records?type=A&name=vault.emin.de")"
+          record_id="$(jq -r '.result[0].id // empty' <<<"$existing")"
+          payload='{"type":"A","name":"vault.emin.de","content":"178.105.82.203","ttl":300,"proxied":false,"comment":"Self-hosted Bitwarden on code.emin.de"}'
+
+          if test -n "$record_id"; then
+            result="$(curl -fsS -X PUT -H "$auth" -H 'Content-Type: application/json' --data "$payload" "${api}/zones/${zone_id}/dns_records/${record_id}")"
+          else
+            result="$(curl -fsS -X POST -H "$auth" -H 'Content-Type: application/json' --data "$payload" "${api}/zones/${zone_id}/dns_records")"
+          fi
+
+          test "$(jq -r '.success' <<<"$result")" = 'true'
+          jq '{success, record: {id: .result.id, name: .result.name, type: .result.type, content: .result.content, proxied: .result.proxied, ttl: .result.ttl}}' <<<"$result"
