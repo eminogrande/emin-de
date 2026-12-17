@@ -9,6 +9,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { disclosureSentences, disclosureLines, editUrl, PAGE_SOURCES, MISTAKE } from '../src/lib/disclosure.mjs';
 import { tr } from '../src/lib/paths.mjs';
+import { decodeEntities } from '../src/lib/text-clean.mjs';
 
 const graph = JSON.parse(readFileSync('src/generated/content.json', 'utf-8'));
 const dist = (p) => path.join('dist', p);
@@ -128,16 +129,18 @@ test('the sitewide footer no longer claims Emin wrote an AI desk post', () => {
 });
 
 const GEMINI_URL = 'https://share.gemini.google/87l8bKJsINTO';
-const GEMINI_NOTE = 'This is a subjective AI assessment, not an intelligence test. AI can make mistakes.';
+const GEMINI_NOTE = 'Subjective AI assessment, paraphrased. AI can make mistakes.';
 
-test('About carries the Gemini assessment as one sourced bullet, not a wall of AI text', () => {
+test('About carries a What others say section: paraphrased bullets, source link, no rating wall', () => {
 	const html = read('about/index.html');
 	const md = read('about/index.md');
+	assert.match(html, /<h2[^>]*>What others say about me<\/h2>/, 'the section heading exists');
+	assert.ok(md.includes('## What others say about me'), 'the Markdown mirror carries the section');
 	for (const [name, body] of [['html', html], ['markdown', md]]) {
-		assert.ok(body.includes('8.5/10'), `${name} keeps the rating`);
 		assert.ok(body.includes(GEMINI_URL), `${name} links the public Gemini conversation`);
 		assert.ok(body.includes(GEMINI_NOTE), `${name} carries the subjective-assessment note`);
 		assert.ok(!body.includes('John von Neumann'), `${name} still ships the full AI quote`);
+		assert.ok(!body.includes('8.5/10'), `${name} still prints the intelligence rating`);
 	}
 	assert.ok(!/<blockquote>/.test(html), 'About no longer renders a blockquote wall');
 });
