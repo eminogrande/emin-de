@@ -2,6 +2,9 @@
 
 [CHANGELOG](CHANGELOG.md) · [PROMPTLOG](PROMPTLOG.md) · [Hosting](docs/HOSTING.md) · [Skills](skills/README.md) · [Plugins](plugins/README.md)
 
+> **Hosting since 2026-12-16:** production is a self-hosted VPS (Caddy + systemd Node origin), see
+> [deploy/vps/README.md](deploy/vps/README.md). Cloudflare Workers retired; the Cloudflare deploy job is disabled.
+
 A Markdown-first, multi-language blog engine built so that people and AI agents can both read it properly. Every post is a Markdown file in this repository; the same file becomes the HTML page, a Markdown mirror, JSON API entries, RSS/Atom/JSON feeds, the sitemap with hreflang, `llms.txt`, `llms-full.txt`, an Open Graph card and MCP tool output. The first site running it is [emin.de](https://emin.de). It is also a template: fork it, change one config file and the content folder, and you have the same engine for another site.
 
 ## Add a post (one command)

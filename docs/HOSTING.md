@@ -1,6 +1,11 @@
 # Hosting decision
 
-**Decision: Cloudflare Workers + Static Assets, deployed by GitHub Actions on every push to `main`.** GitHub stays the single source of truth; every post is a Markdown file readable on github.com. Nobody deploys by hand.
+> **Status 2026-12-16: production is a self-hosted VPS (Caddy + systemd Node origin), not Cloudflare.**
+> The Workers/Pages/R2 on this account were deleted and the Cloudflare deploy job is gated off.
+> See [`deploy/vps/README.md`](../deploy/vps/README.md) for the live layout and update procedure.
+> The comparison below is kept as the historical decision record.
+
+**Decision (historical, 2026-10-06): Cloudflare Workers + Static Assets, deployed by GitHub Actions on every push to `main`.** GitHub stays the single source of truth; every post is a Markdown file readable on github.com. Nobody deploys by hand.
 
 ## Options compared (evidence, 2026-10-06)
 
