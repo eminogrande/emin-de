@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-17 — About cut to sourced bullets
+
+- About body replaced by short bullet groups (Now, Before, In the open, Talks, Elsewhere, Contact), one source link per fact. The prose biography and the full Gemini blockquote are gone; the rating survives as one bullet with the public conversation link and the subjective-AI caveat.
+- disclosure test updated: pins the one-line assessment plus link and caveat in HTML and Markdown, and asserts no blockquote wall remains.
+- Removed the now-dead About blockquote CSS.
+- Verified on the VPS: build:test plus npm test 41/41 (xmllint installed).
+
 ## 2026-12-16 — Hosting moved to a self-hosted VPS
 
 - Production now runs on a VPS as a systemd Node origin (`server.mjs`, port 4321) behind Caddy with
