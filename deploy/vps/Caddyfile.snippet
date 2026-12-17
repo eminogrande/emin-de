@@ -1,0 +1,9 @@
+# Append to the existing Caddyfile (keep the global `servers { timeouts ... }` block).
+emin.de, www.emin.de {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:4321
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		-Server
+	}
+}

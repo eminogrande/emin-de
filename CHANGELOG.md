@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-16 — Hosting moved to a self-hosted VPS
+
+- Production now runs on a VPS as a systemd Node origin (`server.mjs`, port 4321) behind Caddy with
+  automatic TLS. Cloudflare Workers/Pages/R2 for this account were deleted; the Cloudflare deploy
+  job is gated off and the push-to-main trigger removed so pushes no longer redeploy to Cloudflare.
+- Added `deploy/vps/` with the exact systemd unit, Caddyfile snippet and an update runbook.
+- `docs/HOSTING.md` keeps the original Cloudflare decision as history and points to the VPS runbook.
+
 ## 2026-11-29: Why I Started Writing Articles With My Voice + clickable quote TL;DR + slop detector
 
 - Published `content/posts/en/2026/why-i-started-writing-with-my-voice.md` from Emin's 6-minute voice transcript (99.35% exact raw-word match in spoken prose, 10 verified public sources, measured stats table, untouched raw transcript appendix). Publication approved by Emin.

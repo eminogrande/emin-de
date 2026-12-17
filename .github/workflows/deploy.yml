@@ -4,10 +4,11 @@
 # Account:Read + Zone:Workers Routes:Edit for the zone), CLOUDFLARE_ACCOUNT_ID.
 name: deploy
 on:
-  push:
-    branches: [main]
   pull_request:
   workflow_dispatch:
+# Cloudflare retired 2026-12-16: production is a self-hosted VPS (deploy/vps/).
+# push-to-main trigger removed and the deploy job gated off below so merging to
+# main never recreates a Cloudflare Worker. PR build+test CI is kept.
 permissions:
   contents: read
 concurrency:
@@ -54,7 +55,7 @@ jobs:
           name: dist
           path: dist
   deploy:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: false  # Cloudflare retired 2026-12-16; production is the VPS (deploy/vps/).
     needs: build
     runs-on: ubuntu-latest
     environment: production
