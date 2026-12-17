@@ -11,7 +11,6 @@ export function aboutMarkdown() {
 - CEO of Nurisoft Development OÜ, Tallinn. Team of three, as the [trust page](https://nuri.com/trust) states.
 - Rebuilding [nuri.com](https://nuri.com) as a self-custody Bitcoin wallet: passkey PRF keys we never store, MuSig2 2-of-2 with a co-signature that decays on a 77-day timelock, offline [recovery tool](https://github.com/nuri-com/local-nuri-prf-passkey-recovery-tool). Not a bank.
 - Agent payments: x402 pay-per-call access, MCP servers, and sites legible to both crawlers and agents.
-- Outside assessment: Gemini rated me 8.5/10, see the [public conversation](https://share.gemini.google/87l8bKJsINTO). This is a subjective AI assessment, not an intelligence test. AI can make mistakes.
 
 ## Before
 
@@ -26,6 +25,17 @@ export function aboutMarkdown() {
 - [github.com/eminogrande](https://github.com/eminogrande).
 - [Passkey PRF smartcard](https://github.com/nuri-com/nuri-passkey-prf-smartcard): Java Card applet that works as a FIDO2 authenticator and a Bitcoin co-signer, MIT licensed.
 - The habit since the Room 77 days: run the thing, read the code, write down what happened.
+
+## What others say about me
+
+From Gemini, the AI assistant I use, paraphrased from our [public conversation](https://share.gemini.google/87l8bKJsINTO):
+
+- Strips things down to the mechanics: WebAuthn PRF, MuSig2, Java Card applets, a rooted phone as a home server.
+- Hides complex machinery behind simple interfaces; no patience for jargon or marketing fluff.
+- Wide range: cryptography, payment rails, manual f/0.95 glass, vintage audio repair.
+- Fair criticism: too many side quests at once, and sometimes hours engineering around what an off-the-shelf tool solves in five minutes.
+
+Subjective AI assessment, paraphrased. AI can make mistakes.
 
 ## Talks
 

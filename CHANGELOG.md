@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-17 — What others say about me
+
+- The Gemini rating bullet becomes a normal section: four paraphrased bullets (mechanics depth, simple interfaces, range, fair criticism) with the public conversation link and a short subjective-AI note. No intelligence rating, no blockquote.
+- Disclosure test pins the section heading, link and note in HTML and Markdown, and asserts the rating and full quote stay gone.
+
 ## 2026-12-17 — About cut to sourced bullets
 
 - About body replaced by short bullet groups (Now, Before, In the open, Talks, Elsewhere, Contact), one source link per fact. The prose biography and the full Gemini blockquote are gone; the rating survives as one bullet with the public conversation link and the subjective-AI caveat.
